@@ -1,0 +1,1201 @@
+customer_id,gender,senior_citizen,tenure_months,contract_type,internet_service,online_security,tech_support,payment_method,support_tickets,monthly_charges_inr,total_charges_inr,churn
+CUST-10000,Male,0,5,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),0,1480,7400,Yes
+CUST-10001,Female,0,20,Month-to-month,No,No,Yes,Auto-Debit (Bank),3,515,10300,No
+CUST-10002,Male,0,21,Month-to-month,No,No,Yes,Net Banking,2,513,10773,No
+CUST-10003,Male,0,58,Two year,Fiber optic,Yes,Yes,UPI,2,1857,107706,No
+CUST-10004,Male,0,31,Month-to-month,Fiber optic,No,No,Credit Card,3,1304,40424,No
+CUST-10005,Female,0,11,Two year,DSL,No,No,Auto-Debit (Bank),1,584,6424,No
+CUST-10006,Male,0,52,One year,Fiber optic,No,Yes,UPI,1,1500,78000,No
+CUST-10007,Male,0,15,Month-to-month,No,No,No,Net Banking,0,395,5925,Yes
+CUST-10008,Male,0,7,One year,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1803,12621,Yes
+CUST-10009,Female,0,28,Month-to-month,Fiber optic,No,No,UPI,1,1233,34524,Yes
+CUST-10010,Male,0,51,One year,No,No,Yes,Auto-Debit (Bank),1,413,21063,Yes
+CUST-10011,Male,0,58,Month-to-month,DSL,No,No,Credit Card,3,498,28884,No
+CUST-10012,Male,0,5,Month-to-month,No,No,No,UPI,2,263,1315,Yes
+CUST-10013,Male,0,5,Two year,Fiber optic,No,No,UPI,3,1256,6280,No
+CUST-10014,Female,1,8,Two year,DSL,No,No,UPI,0,691,5528,No
+CUST-10015,Male,1,64,Two year,DSL,No,No,UPI,0,920,58880,No
+CUST-10016,Female,0,10,Month-to-month,DSL,No,No,Credit Card,2,726,7260,No
+CUST-10017,Female,0,38,Two year,DSL,No,No,Auto-Debit (Bank),5,580,22040,No
+CUST-10018,Female,0,8,Month-to-month,DSL,No,No,UPI,3,592,4736,Yes
+CUST-10019,Male,0,25,Month-to-month,Fiber optic,No,No,UPI,4,1266,31650,No
+CUST-10020,Female,0,66,Month-to-month,Fiber optic,No,Yes,UPI,0,1395,92070,No
+CUST-10021,Male,0,50,One year,DSL,Yes,No,Net Banking,3,870,43500,Yes
+CUST-10022,Female,0,67,Month-to-month,Fiber optic,Yes,Yes,UPI,2,1220,81740,No
+CUST-10023,Female,0,49,Month-to-month,DSL,No,No,Net Banking,2,790,38710,No
+CUST-10024,Female,0,36,Two year,Fiber optic,No,No,Auto-Debit (Bank),2,1355,48780,No
+CUST-10025,Female,0,68,Month-to-month,DSL,No,No,UPI,0,407,27676,No
+CUST-10026,Female,0,41,Month-to-month,DSL,No,Yes,Net Banking,2,948,38868,No
+CUST-10027,Female,0,62,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1874,116188,Yes
+CUST-10028,Female,0,10,Two year,Fiber optic,No,No,Credit Card,2,1270,12700,No
+CUST-10029,Female,0,21,Month-to-month,Fiber optic,No,No,Net Banking,2,1197,25137,Yes
+CUST-10030,Male,0,36,Month-to-month,DSL,Yes,No,UPI,2,700,25200,No
+CUST-10031,Male,1,12,Two year,No,Yes,No,UPI,5,434,5208,No
+CUST-10032,Female,0,2,Two year,Fiber optic,No,No,Credit Card,1,1446,2892,Yes
+CUST-10033,Female,0,13,Month-to-month,DSL,Yes,No,UPI,1,864,11232,Yes
+CUST-10034,Female,0,53,One year,Fiber optic,No,Yes,UPI,2,1153,61109,No
+CUST-10035,Male,0,32,Two year,Fiber optic,Yes,No,UPI,4,1576,50432,Yes
+CUST-10036,Female,0,16,One year,No,No,Yes,UPI,2,495,7920,No
+CUST-10037,Male,0,32,Month-to-month,Fiber optic,No,No,Credit Card,3,818,26176,Yes
+CUST-10038,Male,0,32,Two year,Fiber optic,No,Yes,UPI,1,1343,42976,No
+CUST-10039,Male,0,11,One year,Fiber optic,No,No,Auto-Debit (Bank),0,1272,13992,Yes
+CUST-10040,Male,0,10,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),1,1469,14690,Yes
+CUST-10041,Male,0,15,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),0,1273,19095,Yes
+CUST-10042,Female,0,17,Month-to-month,Fiber optic,Yes,No,UPI,2,1961,33337,Yes
+CUST-10043,Female,0,40,Month-to-month,DSL,No,Yes,Credit Card,2,927,37080,Yes
+CUST-10044,Female,0,18,One year,Fiber optic,No,Yes,UPI,4,1290,23220,Yes
+CUST-10045,Female,1,55,Month-to-month,DSL,No,No,Credit Card,4,739,40645,No
+CUST-10046,Female,0,25,Month-to-month,Fiber optic,No,Yes,Net Banking,1,1379,34475,No
+CUST-10047,Male,0,59,One year,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1631,96229,No
+CUST-10048,Female,0,22,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),1,726,15972,No
+CUST-10049,Female,0,30,Two year,No,No,No,Auto-Debit (Bank),1,309,9270,No
+CUST-10050,Male,0,44,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),0,1138,50072,Yes
+CUST-10051,Female,0,32,Month-to-month,No,No,No,Net Banking,4,244,7808,No
+CUST-10052,Male,0,51,Month-to-month,DSL,No,No,Net Banking,2,472,24072,No
+CUST-10053,Female,0,46,Month-to-month,DSL,Yes,Yes,UPI,3,1059,48714,No
+CUST-10054,Male,0,21,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,687,14427,No
+CUST-10055,Female,0,32,One year,Fiber optic,Yes,No,Net Banking,0,1126,36032,No
+CUST-10056,Female,0,39,Two year,Fiber optic,No,No,Net Banking,1,1588,61932,No
+CUST-10057,Male,0,12,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),0,878,10536,No
+CUST-10058,Male,0,47,One year,Fiber optic,No,Yes,Auto-Debit (Bank),1,1012,47564,No
+CUST-10059,Male,0,18,One year,No,Yes,No,UPI,2,408,7344,No
+CUST-10060,Male,0,21,Two year,Fiber optic,No,No,Net Banking,1,937,19677,No
+CUST-10061,Male,1,13,Month-to-month,Fiber optic,No,No,UPI,2,1368,17784,Yes
+CUST-10062,Male,0,21,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),0,633,13293,No
+CUST-10063,Male,0,8,Month-to-month,Fiber optic,No,Yes,UPI,2,1265,10120,Yes
+CUST-10064,Male,0,46,One year,DSL,No,Yes,UPI,3,728,33488,No
+CUST-10065,Female,0,7,Two year,DSL,Yes,No,Auto-Debit (Bank),1,825,5775,No
+CUST-10066,Female,0,23,Month-to-month,No,No,Yes,Net Banking,2,458,10534,No
+CUST-10067,Male,0,22,Month-to-month,DSL,No,Yes,UPI,0,769,16918,No
+CUST-10068,Female,0,22,Two year,DSL,Yes,No,Auto-Debit (Bank),2,674,14828,No
+CUST-10069,Female,0,29,Two year,DSL,Yes,Yes,UPI,1,934,27086,Yes
+CUST-10070,Female,0,13,Two year,No,No,No,UPI,3,356,4628,No
+CUST-10071,Female,1,2,One year,Fiber optic,No,No,Auto-Debit (Bank),2,1258,2516,Yes
+CUST-10072,Male,0,29,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),3,1225,35525,Yes
+CUST-10073,Female,0,52,One year,Fiber optic,No,No,UPI,1,1205,62660,No
+CUST-10074,Male,0,27,One year,Fiber optic,Yes,No,UPI,2,1140,30780,Yes
+CUST-10075,Female,1,50,Month-to-month,DSL,Yes,No,UPI,2,665,33250,No
+CUST-10076,Female,0,23,One year,DSL,No,Yes,UPI,1,732,16836,No
+CUST-10077,Female,0,44,One year,DSL,Yes,Yes,Net Banking,1,902,39688,No
+CUST-10078,Male,1,22,Month-to-month,Fiber optic,No,Yes,Net Banking,0,1232,27104,No
+CUST-10079,Female,1,43,Two year,DSL,No,No,UPI,3,668,28724,No
+CUST-10080,Male,0,37,One year,Fiber optic,Yes,No,Auto-Debit (Bank),3,1009,37333,Yes
+CUST-10081,Female,0,61,Two year,DSL,No,No,Net Banking,1,977,59597,No
+CUST-10082,Male,0,56,Month-to-month,DSL,Yes,No,UPI,1,653,36568,No
+CUST-10083,Female,0,3,Month-to-month,Fiber optic,No,Yes,Credit Card,2,1037,3111,No
+CUST-10084,Male,1,63,One year,Fiber optic,Yes,No,Net Banking,0,1667,105021,Yes
+CUST-10085,Male,0,19,Month-to-month,Fiber optic,No,No,UPI,2,1163,22097,No
+CUST-10086,Female,0,23,One year,No,Yes,Yes,UPI,2,574,13202,No
+CUST-10087,Male,0,29,One year,No,No,No,Net Banking,3,303,8787,No
+CUST-10088,Female,0,30,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),1,474,14220,Yes
+CUST-10089,Female,0,39,Month-to-month,Fiber optic,Yes,No,UPI,3,1430,55770,Yes
+CUST-10090,Female,0,25,Month-to-month,Fiber optic,No,No,UPI,2,995,24875,Yes
+CUST-10091,Female,0,8,Month-to-month,DSL,Yes,Yes,Auto-Debit (Bank),1,820,6560,Yes
+CUST-10092,Female,0,58,Two year,DSL,No,No,Credit Card,2,802,46516,No
+CUST-10093,Female,0,16,Two year,Fiber optic,Yes,Yes,Credit Card,3,1524,24384,No
+CUST-10094,Female,0,72,One year,Fiber optic,No,No,Net Banking,1,1342,96624,No
+CUST-10095,Female,0,1,One year,DSL,Yes,No,UPI,6,1010,1010,Yes
+CUST-10096,Female,0,5,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),3,1319,6595,Yes
+CUST-10097,Female,0,3,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),3,1039,3117,No
+CUST-10098,Female,0,65,One year,Fiber optic,No,No,Auto-Debit (Bank),2,1028,66820,No
+CUST-10099,Male,0,4,One year,DSL,Yes,No,UPI,3,1163,4652,Yes
+CUST-10100,Male,0,64,Two year,No,No,Yes,Net Banking,2,316,20224,No
+CUST-10101,Female,0,10,Month-to-month,No,No,No,Credit Card,2,283,2830,Yes
+CUST-10102,Female,0,21,Two year,DSL,Yes,No,Auto-Debit (Bank),2,955,20055,No
+CUST-10103,Female,0,46,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),2,895,41170,No
+CUST-10104,Female,0,27,Month-to-month,Fiber optic,Yes,Yes,UPI,2,1363,36801,Yes
+CUST-10105,Female,1,66,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),1,825,54450,No
+CUST-10106,Female,0,41,Two year,Fiber optic,No,No,Credit Card,0,1392,57072,No
+CUST-10107,Female,0,13,Two year,DSL,No,Yes,Auto-Debit (Bank),3,882,11466,No
+CUST-10108,Female,0,9,One year,Fiber optic,No,No,Net Banking,3,1167,10503,Yes
+CUST-10109,Male,0,36,One year,Fiber optic,Yes,No,Auto-Debit (Bank),3,1190,42840,Yes
+CUST-10110,Female,0,58,One year,Fiber optic,No,No,UPI,1,844,48952,No
+CUST-10111,Male,0,54,Two year,Fiber optic,Yes,No,Credit Card,2,1114,60156,No
+CUST-10112,Female,0,12,Month-to-month,Fiber optic,No,No,UPI,0,1249,14988,Yes
+CUST-10113,Female,0,14,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1280,17920,Yes
+CUST-10114,Male,0,34,Month-to-month,No,No,Yes,UPI,2,542,18428,No
+CUST-10115,Female,1,53,Two year,Fiber optic,Yes,Yes,Auto-Debit (Bank),0,1402,74306,No
+CUST-10116,Male,0,20,One year,DSL,No,No,Credit Card,2,794,15880,No
+CUST-10117,Female,1,16,Month-to-month,No,No,Yes,Auto-Debit (Bank),4,443,7088,No
+CUST-10118,Female,0,70,Month-to-month,No,Yes,No,Credit Card,3,423,29610,No
+CUST-10119,Male,0,56,Two year,DSL,No,No,Auto-Debit (Bank),3,770,43120,Yes
+CUST-10120,Female,1,58,Month-to-month,DSL,No,Yes,UPI,5,905,52490,No
+CUST-10121,Male,0,4,One year,Fiber optic,No,No,Credit Card,3,1270,5080,Yes
+CUST-10122,Female,0,4,Two year,Fiber optic,No,No,UPI,3,843,3372,No
+CUST-10123,Male,0,20,Month-to-month,Fiber optic,No,No,UPI,2,1146,22920,Yes
+CUST-10124,Male,0,10,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),1,683,6830,No
+CUST-10125,Female,1,24,One year,DSL,No,No,UPI,2,736,17664,Yes
+CUST-10126,Female,0,26,Two year,Fiber optic,Yes,Yes,UPI,1,1577,41002,Yes
+CUST-10127,Male,0,37,One year,Fiber optic,No,No,Credit Card,0,1240,45880,No
+CUST-10128,Female,0,54,Two year,DSL,No,No,Auto-Debit (Bank),2,862,46548,No
+CUST-10129,Female,0,21,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),4,1291,27111,Yes
+CUST-10130,Female,0,38,Month-to-month,DSL,No,Yes,Net Banking,2,497,18886,No
+CUST-10131,Male,0,46,One year,DSL,Yes,Yes,Auto-Debit (Bank),3,1022,47012,No
+CUST-10132,Male,0,4,Two year,DSL,No,No,Net Banking,0,638,2552,No
+CUST-10133,Male,0,60,Month-to-month,DSL,No,No,UPI,0,780,46800,Yes
+CUST-10134,Male,0,57,Two year,No,Yes,Yes,Auto-Debit (Bank),2,608,34656,No
+CUST-10135,Male,1,45,One year,DSL,No,No,Net Banking,4,728,32760,No
+CUST-10136,Male,0,20,Month-to-month,DSL,No,No,Auto-Debit (Bank),2,949,18980,Yes
+CUST-10137,Male,0,17,Month-to-month,DSL,No,No,Credit Card,1,672,11424,No
+CUST-10138,Male,0,71,Two year,Fiber optic,Yes,Yes,UPI,1,1086,77106,No
+CUST-10139,Male,0,4,Month-to-month,Fiber optic,No,Yes,UPI,2,1198,4792,Yes
+CUST-10140,Female,0,14,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1683,23562,Yes
+CUST-10141,Male,0,3,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),1,1412,4236,Yes
+CUST-10142,Female,0,58,Two year,DSL,Yes,No,Net Banking,2,739,42862,No
+CUST-10143,Female,0,55,One year,No,Yes,No,UPI,2,476,26180,No
+CUST-10144,Female,0,4,Two year,Fiber optic,Yes,No,Net Banking,1,1180,4720,Yes
+CUST-10145,Male,1,24,Month-to-month,Fiber optic,No,No,Net Banking,0,1510,36240,Yes
+CUST-10146,Male,0,34,One year,No,Yes,No,UPI,1,388,13192,No
+CUST-10147,Male,0,30,One year,Fiber optic,Yes,No,UPI,2,1422,42660,No
+CUST-10148,Male,1,19,Two year,Fiber optic,Yes,Yes,Net Banking,2,1448,27512,No
+CUST-10149,Female,0,31,Two year,DSL,No,Yes,Net Banking,1,805,24955,No
+CUST-10150,Male,0,60,Month-to-month,DSL,No,No,Auto-Debit (Bank),0,522,31320,No
+CUST-10151,Male,1,60,One year,Fiber optic,Yes,No,UPI,3,1454,87240,No
+CUST-10152,Male,0,19,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),4,2053,39007,Yes
+CUST-10153,Male,0,49,One year,Fiber optic,Yes,No,Credit Card,1,1074,52626,Yes
+CUST-10154,Male,0,63,Month-to-month,DSL,Yes,No,UPI,3,991,62433,Yes
+CUST-10155,Female,0,22,Month-to-month,DSL,Yes,Yes,Credit Card,4,945,20790,Yes
+CUST-10156,Male,0,24,Month-to-month,Fiber optic,No,Yes,UPI,1,1387,33288,Yes
+CUST-10157,Female,0,30,One year,DSL,Yes,Yes,UPI,3,866,25980,Yes
+CUST-10158,Male,1,58,Month-to-month,No,No,No,Auto-Debit (Bank),2,377,21866,No
+CUST-10159,Female,0,31,One year,Fiber optic,Yes,Yes,UPI,1,1426,44206,No
+CUST-10160,Male,0,64,Month-to-month,DSL,No,No,UPI,2,730,46720,Yes
+CUST-10161,Male,0,19,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,680,12920,Yes
+CUST-10162,Female,0,48,Two year,Fiber optic,No,No,UPI,3,1295,62160,No
+CUST-10163,Female,0,45,Month-to-month,Fiber optic,No,Yes,UPI,2,1628,73260,Yes
+CUST-10164,Female,0,55,Month-to-month,DSL,No,No,UPI,1,840,46200,No
+CUST-10165,Male,0,55,One year,No,No,No,Net Banking,2,273,15015,No
+CUST-10166,Female,0,18,Month-to-month,DSL,No,No,Auto-Debit (Bank),3,673,12114,No
+CUST-10167,Male,1,63,Month-to-month,DSL,No,No,Auto-Debit (Bank),2,587,36981,No
+CUST-10168,Male,0,47,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),1,648,30456,Yes
+CUST-10169,Female,0,57,Two year,Fiber optic,No,No,Net Banking,2,1476,84132,No
+CUST-10170,Female,0,45,One year,DSL,No,No,UPI,4,782,35190,No
+CUST-10171,Male,1,33,One year,Fiber optic,No,No,Credit Card,5,1298,42834,No
+CUST-10172,Male,0,17,One year,Fiber optic,Yes,No,Credit Card,2,1126,19142,No
+CUST-10173,Female,0,70,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),0,966,67620,No
+CUST-10174,Female,0,4,Month-to-month,DSL,No,Yes,UPI,2,867,3468,No
+CUST-10175,Female,0,20,One year,Fiber optic,Yes,No,Credit Card,4,944,18880,No
+CUST-10176,Male,0,47,Month-to-month,No,No,No,UPI,1,218,10246,No
+CUST-10177,Male,0,15,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),4,1178,17670,Yes
+CUST-10178,Male,0,70,Month-to-month,Fiber optic,No,Yes,Credit Card,1,1479,103530,No
+CUST-10179,Male,0,47,Month-to-month,Fiber optic,No,No,UPI,0,1036,48692,Yes
+CUST-10180,Male,0,9,Two year,DSL,No,No,Credit Card,1,609,5481,No
+CUST-10181,Male,0,16,Month-to-month,DSL,No,Yes,UPI,2,934,14944,Yes
+CUST-10182,Female,0,69,Month-to-month,Fiber optic,No,No,Credit Card,2,1085,74865,Yes
+CUST-10183,Male,0,61,Month-to-month,DSL,No,No,Auto-Debit (Bank),2,848,51728,No
+CUST-10184,Male,0,10,Two year,Fiber optic,No,No,UPI,3,1740,17400,No
+CUST-10185,Male,1,50,Month-to-month,DSL,Yes,No,UPI,4,680,34000,No
+CUST-10186,Female,0,3,Month-to-month,Fiber optic,No,No,Net Banking,2,1455,4365,Yes
+CUST-10187,Male,0,70,One year,Fiber optic,No,Yes,UPI,0,1640,114800,No
+CUST-10188,Male,0,51,One year,No,No,No,UPI,2,359,18309,No
+CUST-10189,Female,1,19,Month-to-month,Fiber optic,No,No,UPI,2,893,16967,No
+CUST-10190,Male,0,42,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,922,38724,Yes
+CUST-10191,Male,0,35,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),1,658,23030,No
+CUST-10192,Male,0,46,Month-to-month,No,Yes,No,UPI,1,467,21482,No
+CUST-10193,Male,0,26,Month-to-month,Fiber optic,Yes,Yes,UPI,1,1164,30264,Yes
+CUST-10194,Male,0,69,Month-to-month,Fiber optic,No,No,UPI,2,1091,75279,No
+CUST-10195,Female,1,64,Month-to-month,Fiber optic,No,Yes,UPI,1,1288,82432,No
+CUST-10196,Female,1,37,Month-to-month,DSL,Yes,Yes,Auto-Debit (Bank),1,1195,44215,Yes
+CUST-10197,Female,0,49,One year,Fiber optic,No,Yes,Credit Card,3,1411,69139,Yes
+CUST-10198,Male,0,21,Two year,DSL,No,No,UPI,4,671,14091,No
+CUST-10199,Male,1,64,One year,No,No,Yes,UPI,4,432,27648,No
+CUST-10200,Male,0,5,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),2,1317,6585,No
+CUST-10201,Female,0,70,Month-to-month,Fiber optic,Yes,Yes,Net Banking,2,1438,100660,No
+CUST-10202,Male,0,4,Two year,Fiber optic,Yes,Yes,Net Banking,0,1649,6596,Yes
+CUST-10203,Male,0,39,Month-to-month,Fiber optic,Yes,No,Credit Card,1,1168,45552,Yes
+CUST-10204,Female,0,35,Month-to-month,No,Yes,No,UPI,0,327,11445,No
+CUST-10205,Male,0,1,One year,Fiber optic,Yes,Yes,UPI,1,1625,1625,Yes
+CUST-10206,Female,1,24,One year,Fiber optic,No,No,UPI,1,985,23640,Yes
+CUST-10207,Female,1,57,One year,DSL,Yes,No,UPI,3,727,41439,No
+CUST-10208,Female,0,70,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),2,1338,93660,No
+CUST-10209,Male,0,41,Month-to-month,DSL,Yes,Yes,Credit Card,1,1099,45059,No
+CUST-10210,Male,1,54,Two year,Fiber optic,No,No,Credit Card,1,1350,72900,No
+CUST-10211,Male,0,46,Month-to-month,DSL,No,Yes,Credit Card,3,755,34730,Yes
+CUST-10212,Male,0,60,One year,No,Yes,Yes,UPI,0,644,38640,No
+CUST-10213,Male,1,60,One year,DSL,No,Yes,Credit Card,6,999,59940,No
+CUST-10214,Male,1,57,One year,No,Yes,No,UPI,2,338,19266,No
+CUST-10215,Male,0,31,Month-to-month,Fiber optic,No,Yes,UPI,3,1341,41571,Yes
+CUST-10216,Female,0,24,Month-to-month,Fiber optic,No,Yes,Credit Card,3,1428,34272,No
+CUST-10217,Male,0,36,One year,DSL,No,Yes,UPI,0,916,32976,No
+CUST-10218,Female,0,30,Two year,DSL,No,No,Auto-Debit (Bank),2,920,27600,No
+CUST-10219,Male,0,24,Two year,Fiber optic,No,No,UPI,2,1121,26904,No
+CUST-10220,Male,0,30,Month-to-month,Fiber optic,No,Yes,Credit Card,1,1363,40890,No
+CUST-10221,Male,0,7,Month-to-month,Fiber optic,No,No,Credit Card,2,892,6244,Yes
+CUST-10222,Female,0,35,Two year,Fiber optic,Yes,No,UPI,1,1248,43680,No
+CUST-10223,Female,0,55,One year,Fiber optic,Yes,No,Credit Card,2,1676,92180,No
+CUST-10224,Female,0,14,Two year,DSL,No,Yes,UPI,2,750,10500,No
+CUST-10225,Female,1,10,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),4,1194,11940,Yes
+CUST-10226,Male,0,16,One year,Fiber optic,No,Yes,Credit Card,1,1822,29152,Yes
+CUST-10227,Female,0,54,One year,DSL,Yes,No,Credit Card,2,669,36126,No
+CUST-10228,Male,0,70,One year,DSL,No,Yes,Net Banking,2,671,46970,No
+CUST-10229,Male,0,44,Month-to-month,No,Yes,No,UPI,2,356,15664,Yes
+CUST-10230,Female,0,45,Month-to-month,DSL,No,No,Credit Card,3,832,37440,No
+CUST-10231,Female,0,56,One year,Fiber optic,Yes,No,Auto-Debit (Bank),3,1267,70952,No
+CUST-10232,Female,0,57,Month-to-month,DSL,No,Yes,Net Banking,0,929,52953,No
+CUST-10233,Female,0,21,Month-to-month,DSL,Yes,No,UPI,2,764,16044,Yes
+CUST-10234,Female,0,68,Two year,Fiber optic,No,Yes,Credit Card,2,1484,100912,No
+CUST-10235,Female,0,50,Month-to-month,DSL,No,No,Auto-Debit (Bank),3,694,34700,Yes
+CUST-10236,Female,1,33,Two year,No,No,No,UPI,3,314,10362,No
+CUST-10237,Female,0,7,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1115,7805,Yes
+CUST-10238,Male,0,70,One year,Fiber optic,No,No,UPI,1,1263,88410,No
+CUST-10239,Female,0,15,Two year,Fiber optic,No,No,Auto-Debit (Bank),1,919,13785,No
+CUST-10240,Female,0,32,Month-to-month,Fiber optic,No,No,Net Banking,0,1512,48384,Yes
+CUST-10241,Male,0,20,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),0,1557,31140,Yes
+CUST-10242,Female,0,15,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),0,839,12585,Yes
+CUST-10243,Male,1,48,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),2,1145,54960,Yes
+CUST-10244,Male,0,71,One year,No,Yes,No,UPI,5,487,34577,No
+CUST-10245,Female,0,21,Two year,DSL,Yes,No,UPI,4,920,19320,No
+CUST-10246,Male,0,42,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),2,652,27384,No
+CUST-10247,Male,1,26,Month-to-month,No,Yes,No,UPI,3,390,10140,No
+CUST-10248,Male,0,14,Month-to-month,Fiber optic,No,No,UPI,2,1602,22428,Yes
+CUST-10249,Male,0,57,One year,Fiber optic,Yes,No,Auto-Debit (Bank),0,1565,89205,Yes
+CUST-10250,Female,0,37,Month-to-month,DSL,No,No,UPI,0,755,27935,No
+CUST-10251,Male,0,58,One year,No,No,No,UPI,1,294,17052,No
+CUST-10252,Female,0,21,One year,DSL,No,No,Auto-Debit (Bank),2,554,11634,No
+CUST-10253,Male,1,69,One year,Fiber optic,No,Yes,UPI,1,1338,92322,No
+CUST-10254,Male,0,3,Month-to-month,No,No,Yes,Net Banking,1,398,1194,Yes
+CUST-10255,Male,0,37,One year,Fiber optic,No,No,Net Banking,0,884,32708,No
+CUST-10256,Male,0,49,Month-to-month,No,Yes,No,Credit Card,2,469,22981,Yes
+CUST-10257,Female,0,19,Month-to-month,No,Yes,No,UPI,1,491,9329,No
+CUST-10258,Female,0,12,Two year,Fiber optic,Yes,No,Credit Card,2,1593,19116,No
+CUST-10259,Male,0,61,One year,DSL,No,Yes,Credit Card,2,647,39467,No
+CUST-10260,Male,0,41,Month-to-month,Fiber optic,Yes,No,Credit Card,2,1383,56703,Yes
+CUST-10261,Female,0,33,Month-to-month,Fiber optic,Yes,Yes,UPI,1,1719,56727,Yes
+CUST-10262,Male,0,50,Month-to-month,DSL,No,Yes,Credit Card,0,853,42650,No
+CUST-10263,Male,0,68,Month-to-month,DSL,No,No,Credit Card,1,642,43656,Yes
+CUST-10264,Male,0,71,Month-to-month,No,No,Yes,Auto-Debit (Bank),0,425,30175,No
+CUST-10265,Female,0,33,Month-to-month,DSL,Yes,No,Credit Card,4,901,29733,Yes
+CUST-10266,Female,0,24,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),2,894,21456,Yes
+CUST-10267,Female,0,61,One year,DSL,No,No,Auto-Debit (Bank),1,688,41968,Yes
+CUST-10268,Male,1,61,One year,No,Yes,Yes,UPI,5,647,39467,No
+CUST-10269,Male,1,28,One year,Fiber optic,No,Yes,Auto-Debit (Bank),1,1372,38416,No
+CUST-10270,Female,0,58,Month-to-month,No,No,Yes,UPI,2,485,28130,No
+CUST-10271,Female,0,43,Two year,Fiber optic,No,No,Auto-Debit (Bank),3,1256,54008,Yes
+CUST-10272,Female,0,41,Two year,DSL,Yes,No,UPI,1,927,38007,No
+CUST-10273,Female,0,39,Two year,Fiber optic,No,No,Auto-Debit (Bank),1,1461,56979,No
+CUST-10274,Male,0,49,Two year,Fiber optic,No,Yes,UPI,2,1360,66640,No
+CUST-10275,Female,0,17,Two year,Fiber optic,No,No,Credit Card,1,1069,18173,Yes
+CUST-10276,Male,0,70,One year,DSL,No,Yes,Credit Card,1,695,48650,No
+CUST-10277,Female,0,70,Month-to-month,Fiber optic,Yes,Yes,UPI,2,1418,99260,No
+CUST-10278,Male,0,65,One year,Fiber optic,Yes,No,UPI,0,1500,97500,No
+CUST-10279,Female,0,5,One year,DSL,No,No,UPI,3,845,4225,No
+CUST-10280,Female,0,2,One year,No,No,Yes,Net Banking,1,395,790,No
+CUST-10281,Female,0,22,One year,Fiber optic,No,Yes,Auto-Debit (Bank),1,1136,24992,No
+CUST-10282,Female,0,57,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1363,77691,Yes
+CUST-10283,Male,0,66,Month-to-month,Fiber optic,No,Yes,UPI,3,1167,77022,No
+CUST-10284,Female,0,16,Two year,Fiber optic,No,Yes,Credit Card,3,1363,21808,No
+CUST-10285,Male,0,51,One year,No,No,No,Net Banking,1,220,11220,No
+CUST-10286,Male,0,39,One year,No,Yes,No,Credit Card,2,410,15990,No
+CUST-10287,Male,0,40,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,522,20880,Yes
+CUST-10288,Male,0,38,Month-to-month,Fiber optic,Yes,No,UPI,3,1012,38456,Yes
+CUST-10289,Female,0,60,Two year,DSL,No,No,UPI,0,672,40320,No
+CUST-10290,Male,0,59,One year,DSL,No,Yes,UPI,3,673,39707,No
+CUST-10291,Male,1,10,Two year,No,No,No,UPI,2,279,2790,No
+CUST-10292,Male,0,64,Month-to-month,DSL,Yes,No,UPI,0,629,40256,No
+CUST-10293,Female,0,63,One year,DSL,No,Yes,UPI,2,1050,66150,No
+CUST-10294,Female,0,49,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),1,1006,49294,Yes
+CUST-10295,Female,0,64,One year,Fiber optic,No,Yes,Net Banking,1,902,57728,No
+CUST-10296,Female,0,32,Month-to-month,No,Yes,Yes,Auto-Debit (Bank),3,589,18848,No
+CUST-10297,Male,1,7,Month-to-month,DSL,No,Yes,Credit Card,3,899,6293,Yes
+CUST-10298,Male,0,21,One year,DSL,No,No,Credit Card,4,507,10647,No
+CUST-10299,Female,0,20,Two year,Fiber optic,No,No,UPI,3,1524,30480,Yes
+CUST-10300,Male,0,26,Month-to-month,DSL,No,No,Credit Card,0,688,17888,Yes
+CUST-10301,Male,0,68,Two year,DSL,Yes,No,UPI,1,767,52156,No
+CUST-10302,Male,0,15,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1255,18825,Yes
+CUST-10303,Female,0,14,Month-to-month,Fiber optic,No,Yes,UPI,2,1108,15512,Yes
+CUST-10304,Female,0,27,Month-to-month,DSL,Yes,Yes,Net Banking,2,821,22167,No
+CUST-10305,Male,1,40,Month-to-month,DSL,Yes,Yes,UPI,1,1144,45760,Yes
+CUST-10306,Female,0,58,Month-to-month,DSL,No,Yes,UPI,4,788,45704,No
+CUST-10307,Female,0,28,Month-to-month,Fiber optic,No,No,Net Banking,0,940,26320,No
+CUST-10308,Female,0,26,Month-to-month,DSL,Yes,No,UPI,2,926,24076,No
+CUST-10309,Female,0,63,Two year,Fiber optic,Yes,No,Credit Card,1,1434,90342,No
+CUST-10310,Female,0,66,Month-to-month,Fiber optic,Yes,Yes,Credit Card,0,1209,79794,No
+CUST-10311,Male,0,25,One year,Fiber optic,No,No,Credit Card,4,1003,25075,Yes
+CUST-10312,Female,0,3,Month-to-month,Fiber optic,No,Yes,Net Banking,1,1520,4560,Yes
+CUST-10313,Male,0,72,One year,Fiber optic,No,Yes,Net Banking,2,1289,92808,No
+CUST-10314,Male,0,44,Month-to-month,Fiber optic,No,No,UPI,0,1596,70224,Yes
+CUST-10315,Female,0,42,Month-to-month,Fiber optic,Yes,No,Credit Card,2,1453,61026,Yes
+CUST-10316,Male,0,6,Month-to-month,Fiber optic,No,Yes,Credit Card,3,1226,7356,Yes
+CUST-10317,Male,1,39,Month-to-month,DSL,No,No,Credit Card,2,843,32877,No
+CUST-10318,Male,0,52,Month-to-month,DSL,Yes,Yes,UPI,2,961,49972,No
+CUST-10319,Female,0,23,One year,Fiber optic,No,No,Credit Card,1,1017,23391,No
+CUST-10320,Female,1,50,Two year,No,No,No,Net Banking,2,317,15850,No
+CUST-10321,Male,0,43,Two year,Fiber optic,No,No,Net Banking,1,1374,59082,No
+CUST-10322,Female,1,19,One year,DSL,No,Yes,Auto-Debit (Bank),4,670,12730,No
+CUST-10323,Female,0,69,Month-to-month,Fiber optic,Yes,No,UPI,2,1479,102051,No
+CUST-10324,Female,0,51,Month-to-month,Fiber optic,Yes,No,UPI,2,1707,87057,Yes
+CUST-10325,Female,0,11,Month-to-month,DSL,No,No,Credit Card,2,776,8536,No
+CUST-10326,Male,0,12,Month-to-month,DSL,Yes,Yes,Credit Card,3,1016,12192,Yes
+CUST-10327,Male,0,8,Month-to-month,No,No,No,Auto-Debit (Bank),1,199,1592,Yes
+CUST-10328,Female,0,24,One year,DSL,No,No,UPI,4,645,15480,Yes
+CUST-10329,Female,0,41,Month-to-month,No,No,No,Auto-Debit (Bank),1,345,14145,Yes
+CUST-10330,Male,0,36,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),0,1088,39168,Yes
+CUST-10331,Male,0,72,Two year,Fiber optic,No,No,Net Banking,1,1073,77256,No
+CUST-10332,Female,1,55,Two year,Fiber optic,No,No,Credit Card,0,1330,73150,No
+CUST-10333,Male,0,9,Month-to-month,Fiber optic,No,No,UPI,1,1260,11340,Yes
+CUST-10334,Female,0,47,Two year,DSL,Yes,Yes,Auto-Debit (Bank),3,907,42629,No
+CUST-10335,Female,0,15,Two year,DSL,Yes,No,UPI,2,672,10080,No
+CUST-10336,Male,0,48,Month-to-month,Fiber optic,Yes,Yes,Net Banking,0,1384,66432,No
+CUST-10337,Male,1,42,Month-to-month,No,Yes,No,UPI,4,344,14448,Yes
+CUST-10338,Female,0,60,Month-to-month,No,Yes,Yes,Auto-Debit (Bank),2,544,32640,Yes
+CUST-10339,Female,0,70,Two year,Fiber optic,Yes,No,UPI,2,1135,79450,No
+CUST-10340,Male,0,12,Two year,Fiber optic,No,Yes,Credit Card,4,1706,20472,No
+CUST-10341,Female,0,2,Month-to-month,Fiber optic,No,Yes,Credit Card,3,1396,2792,Yes
+CUST-10342,Male,0,7,Month-to-month,Fiber optic,Yes,No,Credit Card,1,1494,10458,Yes
+CUST-10343,Female,0,3,One year,Fiber optic,No,Yes,UPI,3,973,2919,Yes
+CUST-10344,Male,0,3,Month-to-month,DSL,No,Yes,UPI,3,796,2388,Yes
+CUST-10345,Male,0,27,Month-to-month,Fiber optic,Yes,Yes,UPI,1,1802,48654,Yes
+CUST-10346,Male,0,40,Two year,Fiber optic,No,No,Credit Card,0,699,27960,No
+CUST-10347,Female,1,33,One year,No,No,No,UPI,2,289,9537,No
+CUST-10348,Female,1,1,Two year,DSL,No,No,Auto-Debit (Bank),4,772,772,No
+CUST-10349,Male,0,8,Two year,No,No,No,Net Banking,0,269,2152,No
+CUST-10350,Female,0,32,One year,Fiber optic,Yes,No,Net Banking,2,1158,37056,No
+CUST-10351,Male,0,48,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),4,1272,61056,No
+CUST-10352,Male,0,4,One year,DSL,Yes,Yes,Auto-Debit (Bank),3,877,3508,No
+CUST-10353,Female,1,70,Month-to-month,Fiber optic,No,No,UPI,2,1227,85890,No
+CUST-10354,Female,0,19,One year,Fiber optic,No,Yes,Credit Card,5,1647,31293,Yes
+CUST-10355,Male,0,32,Month-to-month,DSL,No,Yes,Credit Card,1,841,26912,No
+CUST-10356,Female,0,9,One year,DSL,Yes,No,UPI,1,896,8064,No
+CUST-10357,Female,0,12,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1004,12048,Yes
+CUST-10358,Male,0,11,Month-to-month,DSL,No,Yes,Credit Card,1,921,10131,No
+CUST-10359,Male,0,46,Month-to-month,Fiber optic,No,Yes,Net Banking,1,1553,71438,Yes
+CUST-10360,Female,0,16,Month-to-month,Fiber optic,No,No,UPI,0,1429,22864,Yes
+CUST-10361,Male,0,1,One year,Fiber optic,No,No,Auto-Debit (Bank),2,1412,1412,Yes
+CUST-10362,Male,0,63,One year,Fiber optic,No,No,UPI,2,870,54810,No
+CUST-10363,Female,0,21,Month-to-month,Fiber optic,No,No,UPI,1,1083,22743,Yes
+CUST-10364,Male,0,30,Month-to-month,No,No,No,Net Banking,3,390,11700,No
+CUST-10365,Male,0,13,Month-to-month,DSL,No,No,Credit Card,2,866,11258,Yes
+CUST-10366,Female,0,34,Month-to-month,DSL,No,No,Credit Card,3,865,29410,No
+CUST-10367,Female,0,4,Month-to-month,Fiber optic,Yes,Yes,UPI,3,1592,6368,Yes
+CUST-10368,Male,0,28,Two year,Fiber optic,No,No,Credit Card,0,1020,28560,No
+CUST-10369,Male,0,59,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),1,1797,106023,No
+CUST-10370,Female,0,27,Month-to-month,Fiber optic,Yes,Yes,UPI,4,1863,50301,Yes
+CUST-10371,Female,1,69,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1350,93150,Yes
+CUST-10372,Female,0,25,Month-to-month,DSL,No,No,UPI,2,688,17200,Yes
+CUST-10373,Female,0,3,Month-to-month,DSL,No,No,Credit Card,3,450,1350,Yes
+CUST-10374,Male,0,68,One year,DSL,No,Yes,Auto-Debit (Bank),1,977,66436,No
+CUST-10375,Female,0,25,Month-to-month,Fiber optic,Yes,No,UPI,1,1697,42425,No
+CUST-10376,Female,0,20,Month-to-month,No,Yes,No,UPI,4,385,7700,No
+CUST-10377,Male,0,34,Month-to-month,Fiber optic,No,No,UPI,5,1135,38590,No
+CUST-10378,Female,0,26,Month-to-month,Fiber optic,Yes,Yes,UPI,1,1051,27326,No
+CUST-10379,Male,0,5,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),1,1307,6535,No
+CUST-10380,Female,0,61,Two year,DSL,No,No,Credit Card,5,744,45384,No
+CUST-10381,Female,0,9,One year,No,No,Yes,UPI,0,540,4860,Yes
+CUST-10382,Female,0,50,One year,Fiber optic,No,No,UPI,2,1325,66250,No
+CUST-10383,Male,0,6,Month-to-month,No,No,No,Auto-Debit (Bank),1,319,1914,Yes
+CUST-10384,Male,0,60,Month-to-month,No,Yes,Yes,Credit Card,2,530,31800,Yes
+CUST-10385,Female,0,44,One year,Fiber optic,Yes,Yes,UPI,2,1353,59532,No
+CUST-10386,Male,0,11,One year,Fiber optic,No,Yes,UPI,1,1272,13992,Yes
+CUST-10387,Male,0,66,One year,Fiber optic,No,No,Auto-Debit (Bank),3,1121,73986,No
+CUST-10388,Male,0,47,Month-to-month,No,Yes,Yes,UPI,2,591,27777,No
+CUST-10389,Male,0,3,Month-to-month,Fiber optic,No,No,UPI,2,1695,5085,Yes
+CUST-10390,Male,0,30,Month-to-month,DSL,Yes,No,Credit Card,1,796,23880,No
+CUST-10391,Male,0,21,Two year,Fiber optic,No,No,Auto-Debit (Bank),1,1145,24045,No
+CUST-10392,Female,0,28,One year,DSL,Yes,Yes,Auto-Debit (Bank),0,924,25872,No
+CUST-10393,Female,0,62,One year,Fiber optic,Yes,Yes,Credit Card,2,1508,93496,No
+CUST-10394,Male,0,33,Month-to-month,DSL,Yes,No,Credit Card,1,1023,33759,No
+CUST-10395,Female,0,35,One year,No,No,No,UPI,4,417,14595,Yes
+CUST-10396,Female,1,52,Month-to-month,DSL,No,No,UPI,3,731,38012,Yes
+CUST-10397,Female,0,34,Month-to-month,No,No,Yes,UPI,2,376,12784,Yes
+CUST-10398,Female,1,41,Month-to-month,Fiber optic,No,Yes,UPI,0,1462,59942,Yes
+CUST-10399,Male,0,51,One year,DSL,No,No,Credit Card,2,660,33660,No
+CUST-10400,Female,0,47,Month-to-month,Fiber optic,Yes,Yes,Credit Card,2,1034,48598,Yes
+CUST-10401,Female,0,58,Month-to-month,Fiber optic,No,No,Net Banking,4,1358,78764,Yes
+CUST-10402,Male,1,57,Two year,DSL,No,No,Auto-Debit (Bank),1,570,32490,No
+CUST-10403,Male,0,23,Month-to-month,Fiber optic,No,Yes,UPI,1,1074,24702,No
+CUST-10404,Female,0,48,Month-to-month,DSL,Yes,No,UPI,2,782,37536,No
+CUST-10405,Female,0,22,Month-to-month,No,No,No,Credit Card,6,269,5918,Yes
+CUST-10406,Female,0,17,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1421,24157,Yes
+CUST-10407,Female,1,69,Two year,DSL,No,No,Auto-Debit (Bank),0,700,48300,No
+CUST-10408,Female,0,11,Month-to-month,Fiber optic,Yes,Yes,Credit Card,1,1597,17567,Yes
+CUST-10409,Female,0,15,Month-to-month,Fiber optic,No,No,Credit Card,1,839,12585,Yes
+CUST-10410,Male,0,35,One year,Fiber optic,No,Yes,Credit Card,0,1383,48405,Yes
+CUST-10411,Female,1,33,One year,No,No,No,UPI,1,430,14190,No
+CUST-10412,Female,1,16,One year,No,No,No,Credit Card,1,241,3856,No
+CUST-10413,Male,0,34,Month-to-month,No,No,No,Credit Card,4,289,9826,No
+CUST-10414,Male,0,66,Month-to-month,No,No,Yes,UPI,5,463,30558,No
+CUST-10415,Male,1,40,One year,Fiber optic,No,No,Credit Card,1,1186,47440,No
+CUST-10416,Male,0,28,One year,Fiber optic,No,Yes,UPI,0,1279,35812,Yes
+CUST-10417,Female,0,47,Two year,DSL,No,No,Net Banking,1,820,38540,No
+CUST-10418,Female,1,39,Two year,DSL,Yes,No,UPI,1,992,38688,No
+CUST-10419,Female,0,70,Two year,Fiber optic,No,Yes,Auto-Debit (Bank),2,1260,88200,No
+CUST-10420,Female,0,20,Month-to-month,Fiber optic,No,Yes,UPI,0,1238,24760,Yes
+CUST-10421,Female,0,1,Month-to-month,DSL,No,No,Credit Card,5,624,624,Yes
+CUST-10422,Female,1,72,Two year,DSL,No,Yes,UPI,2,740,53280,No
+CUST-10423,Male,1,63,Month-to-month,Fiber optic,Yes,No,UPI,2,1443,90909,Yes
+CUST-10424,Female,1,67,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1706,114302,No
+CUST-10425,Male,0,4,Two year,DSL,Yes,Yes,Net Banking,1,1093,4372,Yes
+CUST-10426,Male,1,58,Two year,DSL,Yes,No,UPI,0,1111,64438,No
+CUST-10427,Female,1,25,Month-to-month,Fiber optic,No,No,UPI,4,929,23225,Yes
+CUST-10428,Male,0,47,Month-to-month,DSL,No,No,Credit Card,3,763,35861,Yes
+CUST-10429,Female,0,38,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),2,1088,41344,No
+CUST-10430,Male,0,15,Two year,Fiber optic,No,No,Net Banking,1,1661,24915,No
+CUST-10431,Female,0,63,Two year,DSL,Yes,Yes,UPI,4,927,58401,No
+CUST-10432,Male,0,21,Month-to-month,DSL,No,No,Credit Card,0,653,13713,Yes
+CUST-10433,Female,0,57,Month-to-month,Fiber optic,No,No,UPI,3,1591,90687,Yes
+CUST-10434,Female,0,53,Two year,DSL,No,No,UPI,1,602,31906,No
+CUST-10435,Female,0,46,Month-to-month,DSL,No,No,Credit Card,0,590,27140,No
+CUST-10436,Female,0,14,One year,DSL,No,No,Auto-Debit (Bank),3,620,8680,No
+CUST-10437,Female,0,17,Two year,DSL,No,No,Credit Card,2,494,8398,No
+CUST-10438,Male,0,39,Month-to-month,DSL,No,No,UPI,1,581,22659,No
+CUST-10439,Male,0,9,One year,DSL,Yes,No,Auto-Debit (Bank),3,1120,10080,No
+CUST-10440,Male,0,6,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1367,8202,Yes
+CUST-10441,Female,0,23,Month-to-month,Fiber optic,No,Yes,Net Banking,1,1063,24449,Yes
+CUST-10442,Male,0,59,Two year,Fiber optic,No,No,UPI,1,584,34456,No
+CUST-10443,Female,0,46,Month-to-month,DSL,No,Yes,UPI,0,1123,51658,No
+CUST-10444,Female,1,38,Two year,DSL,No,Yes,UPI,2,582,22116,No
+CUST-10445,Male,0,14,One year,Fiber optic,No,Yes,Auto-Debit (Bank),1,1748,24472,No
+CUST-10446,Male,0,72,Month-to-month,Fiber optic,Yes,No,UPI,1,1496,107712,No
+CUST-10447,Female,0,62,Month-to-month,DSL,No,Yes,Net Banking,1,778,48236,No
+CUST-10448,Male,1,35,Month-to-month,Fiber optic,No,Yes,UPI,2,1248,43680,Yes
+CUST-10449,Female,0,19,Month-to-month,DSL,Yes,Yes,Net Banking,0,910,17290,Yes
+CUST-10450,Female,1,30,Month-to-month,Fiber optic,No,No,UPI,4,1550,46500,Yes
+CUST-10451,Female,0,25,Month-to-month,DSL,No,No,Credit Card,2,704,17600,No
+CUST-10452,Female,1,40,Month-to-month,No,No,No,Net Banking,1,253,10120,Yes
+CUST-10453,Female,0,14,One year,Fiber optic,No,No,UPI,0,1031,14434,No
+CUST-10454,Male,1,26,One year,Fiber optic,Yes,No,Net Banking,0,1113,28938,Yes
+CUST-10455,Male,0,22,One year,Fiber optic,No,Yes,Auto-Debit (Bank),3,1211,26642,Yes
+CUST-10456,Female,0,48,Month-to-month,DSL,No,Yes,Net Banking,3,811,38928,No
+CUST-10457,Female,0,51,Month-to-month,DSL,No,Yes,Credit Card,4,679,34629,No
+CUST-10458,Male,0,3,One year,Fiber optic,Yes,Yes,UPI,2,1458,4374,Yes
+CUST-10459,Male,0,42,Month-to-month,DSL,No,No,UPI,0,529,22218,No
+CUST-10460,Female,1,19,Month-to-month,No,Yes,No,UPI,2,381,7239,No
+CUST-10461,Male,1,28,Two year,Fiber optic,Yes,No,UPI,3,1794,50232,No
+CUST-10462,Female,0,45,Two year,Fiber optic,No,No,UPI,2,1031,46395,No
+CUST-10463,Male,0,71,One year,No,Yes,No,UPI,1,478,33938,No
+CUST-10464,Female,0,63,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),1,825,51975,No
+CUST-10465,Male,0,19,One year,No,Yes,Yes,Credit Card,2,573,10887,No
+CUST-10466,Female,0,47,One year,DSL,No,No,UPI,0,835,39245,No
+CUST-10467,Male,0,14,Two year,DSL,Yes,No,UPI,1,889,12446,No
+CUST-10468,Male,0,38,One year,Fiber optic,Yes,Yes,Credit Card,1,1289,48982,Yes
+CUST-10469,Female,0,53,Two year,DSL,Yes,No,UPI,3,708,37524,No
+CUST-10470,Male,0,61,Month-to-month,No,No,No,UPI,2,299,18239,No
+CUST-10471,Female,0,36,Month-to-month,DSL,No,No,UPI,2,803,28908,No
+CUST-10472,Male,0,40,One year,Fiber optic,Yes,No,Net Banking,2,1503,60120,No
+CUST-10473,Female,0,30,One year,Fiber optic,No,Yes,Credit Card,0,946,28380,No
+CUST-10474,Male,1,9,One year,Fiber optic,No,Yes,UPI,2,1278,11502,No
+CUST-10475,Female,0,64,Month-to-month,Fiber optic,No,No,Credit Card,3,1167,74688,Yes
+CUST-10476,Male,0,33,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),1,1466,48378,No
+CUST-10477,Female,0,52,Two year,DSL,No,No,Credit Card,1,800,41600,No
+CUST-10478,Male,0,14,One year,DSL,Yes,No,Credit Card,1,708,9912,Yes
+CUST-10479,Female,1,53,Two year,Fiber optic,No,Yes,Auto-Debit (Bank),1,1061,56233,No
+CUST-10480,Female,0,59,One year,DSL,No,No,UPI,1,751,44309,No
+CUST-10481,Female,0,41,One year,Fiber optic,No,No,UPI,1,940,38540,No
+CUST-10482,Male,0,68,One year,Fiber optic,Yes,Yes,Auto-Debit (Bank),3,1263,85884,No
+CUST-10483,Female,1,68,Two year,Fiber optic,Yes,No,Net Banking,4,1260,85680,No
+CUST-10484,Male,1,8,One year,DSL,No,No,Auto-Debit (Bank),1,485,3880,No
+CUST-10485,Female,0,2,One year,Fiber optic,No,No,Credit Card,3,1080,2160,Yes
+CUST-10486,Male,0,41,Month-to-month,Fiber optic,No,Yes,Net Banking,0,1050,43050,Yes
+CUST-10487,Female,0,55,Month-to-month,Fiber optic,No,No,UPI,3,741,40755,Yes
+CUST-10488,Male,1,16,One year,DSL,Yes,No,Credit Card,1,1335,21360,No
+CUST-10489,Male,0,62,Month-to-month,Fiber optic,Yes,Yes,Credit Card,2,1153,71486,No
+CUST-10490,Female,1,48,Month-to-month,DSL,No,Yes,Net Banking,3,836,40128,Yes
+CUST-10491,Male,0,30,Month-to-month,DSL,No,No,Net Banking,2,622,18660,Yes
+CUST-10492,Male,0,12,Month-to-month,DSL,Yes,Yes,Credit Card,1,905,10860,Yes
+CUST-10493,Female,0,35,Month-to-month,No,No,No,UPI,1,283,9905,Yes
+CUST-10494,Male,0,11,Month-to-month,Fiber optic,No,No,Credit Card,1,1256,13816,Yes
+CUST-10495,Male,0,64,Two year,Fiber optic,Yes,No,UPI,2,1607,102848,No
+CUST-10496,Male,0,50,Month-to-month,No,No,Yes,Credit Card,2,434,21700,No
+CUST-10497,Female,0,21,Month-to-month,Fiber optic,No,No,Net Banking,2,1161,24381,Yes
+CUST-10498,Male,0,69,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),3,1036,71484,No
+CUST-10499,Female,0,48,One year,DSL,No,No,Auto-Debit (Bank),5,737,35376,Yes
+CUST-10500,Male,0,20,Month-to-month,DSL,No,No,Auto-Debit (Bank),2,498,9960,No
+CUST-10501,Male,1,67,Two year,No,No,No,Auto-Debit (Bank),2,204,13668,No
+CUST-10502,Male,1,44,One year,No,No,No,UPI,1,330,14520,No
+CUST-10503,Female,1,33,Two year,DSL,No,No,Credit Card,4,904,29832,No
+CUST-10504,Male,1,61,Month-to-month,Fiber optic,Yes,No,Net Banking,2,1347,82167,Yes
+CUST-10505,Male,0,9,One year,No,No,No,Net Banking,2,209,1881,No
+CUST-10506,Female,0,68,Month-to-month,Fiber optic,No,No,UPI,0,925,62900,No
+CUST-10507,Male,0,35,Two year,Fiber optic,No,Yes,Net Banking,1,1192,41720,No
+CUST-10508,Female,0,65,One year,No,No,Yes,Credit Card,1,381,24765,No
+CUST-10509,Female,0,8,Month-to-month,Fiber optic,Yes,No,UPI,1,1631,13048,Yes
+CUST-10510,Male,0,45,Month-to-month,Fiber optic,No,No,UPI,2,826,37170,No
+CUST-10511,Female,0,47,Month-to-month,Fiber optic,No,No,UPI,3,1157,54379,No
+CUST-10512,Male,0,40,One year,No,Yes,No,Net Banking,3,403,16120,No
+CUST-10513,Female,0,54,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),4,863,46602,No
+CUST-10514,Female,0,46,One year,DSL,No,No,Credit Card,3,665,30590,Yes
+CUST-10515,Male,0,47,Month-to-month,Fiber optic,No,Yes,UPI,1,1473,69231,Yes
+CUST-10516,Female,0,15,One year,DSL,Yes,No,Credit Card,3,760,11400,No
+CUST-10517,Female,1,19,Two year,DSL,No,No,UPI,1,957,18183,Yes
+CUST-10518,Female,0,26,Two year,Fiber optic,Yes,No,UPI,1,1070,27820,No
+CUST-10519,Female,0,52,One year,Fiber optic,Yes,No,Auto-Debit (Bank),1,1200,62400,No
+CUST-10520,Female,1,22,Month-to-month,Fiber optic,No,No,UPI,1,1641,36102,Yes
+CUST-10521,Male,1,21,Month-to-month,No,Yes,No,Credit Card,1,444,9324,Yes
+CUST-10522,Female,1,51,One year,DSL,Yes,Yes,UPI,4,1013,51663,No
+CUST-10523,Male,0,38,Month-to-month,No,Yes,Yes,Credit Card,1,477,18126,No
+CUST-10524,Female,0,20,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),2,1163,23260,No
+CUST-10525,Male,0,29,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),2,576,16704,No
+CUST-10526,Male,0,51,Month-to-month,DSL,No,No,UPI,1,698,35598,No
+CUST-10527,Female,0,4,Month-to-month,DSL,Yes,No,UPI,3,974,3896,Yes
+CUST-10528,Female,0,55,Two year,No,Yes,Yes,Net Banking,3,502,27610,No
+CUST-10529,Female,0,71,Month-to-month,Fiber optic,Yes,No,UPI,1,1608,114168,No
+CUST-10530,Male,0,28,One year,Fiber optic,No,No,Credit Card,2,844,23632,No
+CUST-10531,Female,0,4,Month-to-month,DSL,No,Yes,Net Banking,2,844,3376,Yes
+CUST-10532,Male,0,22,One year,DSL,No,Yes,UPI,5,634,13948,Yes
+CUST-10533,Male,0,45,Month-to-month,DSL,No,No,UPI,2,486,21870,Yes
+CUST-10534,Male,0,67,Two year,Fiber optic,No,Yes,Credit Card,2,1191,79797,No
+CUST-10535,Female,0,66,Two year,DSL,No,Yes,Net Banking,4,824,54384,Yes
+CUST-10536,Female,1,34,Month-to-month,Fiber optic,Yes,Yes,Net Banking,1,1158,39372,Yes
+CUST-10537,Male,0,55,Two year,Fiber optic,No,No,Auto-Debit (Bank),4,928,51040,No
+CUST-10538,Male,0,1,Two year,DSL,Yes,No,Credit Card,2,919,919,No
+CUST-10539,Female,0,72,Two year,DSL,No,No,UPI,0,657,47304,No
+CUST-10540,Male,0,38,Two year,Fiber optic,Yes,No,Net Banking,6,1119,42522,No
+CUST-10541,Female,0,6,Month-to-month,Fiber optic,No,Yes,Net Banking,0,1282,7692,Yes
+CUST-10542,Male,0,25,One year,Fiber optic,Yes,No,UPI,3,1597,39925,No
+CUST-10543,Female,0,17,Month-to-month,Fiber optic,Yes,Yes,UPI,1,1473,25041,Yes
+CUST-10544,Male,0,61,Month-to-month,DSL,No,Yes,UPI,1,723,44103,Yes
+CUST-10545,Female,1,12,Two year,No,No,No,UPI,2,251,3012,No
+CUST-10546,Male,0,6,Month-to-month,Fiber optic,No,No,Credit Card,1,1267,7602,Yes
+CUST-10547,Female,0,27,One year,DSL,No,No,UPI,1,578,15606,No
+CUST-10548,Female,1,8,Two year,No,Yes,No,UPI,2,475,3800,Yes
+CUST-10549,Male,1,65,Two year,No,Yes,No,UPI,3,455,29575,No
+CUST-10550,Male,0,57,Two year,Fiber optic,Yes,Yes,Net Banking,0,1550,88350,No
+CUST-10551,Female,0,40,Month-to-month,No,Yes,Yes,Auto-Debit (Bank),2,570,22800,Yes
+CUST-10552,Male,0,14,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),2,1599,22386,No
+CUST-10553,Female,0,35,Month-to-month,Fiber optic,Yes,Yes,UPI,4,1491,52185,Yes
+CUST-10554,Male,0,48,Month-to-month,Fiber optic,No,No,Net Banking,1,1199,57552,No
+CUST-10555,Female,0,56,Month-to-month,DSL,Yes,Yes,Credit Card,0,1063,59528,No
+CUST-10556,Female,0,49,Month-to-month,Fiber optic,No,Yes,UPI,3,1727,84623,Yes
+CUST-10557,Female,1,13,Two year,Fiber optic,No,No,UPI,1,822,10686,No
+CUST-10558,Female,1,61,One year,Fiber optic,No,No,UPI,1,1202,73322,No
+CUST-10559,Female,0,49,Month-to-month,DSL,No,Yes,UPI,4,1078,52822,No
+CUST-10560,Female,0,46,One year,No,Yes,Yes,Auto-Debit (Bank),3,590,27140,No
+CUST-10561,Male,0,62,Month-to-month,Fiber optic,Yes,No,Net Banking,7,1429,88598,Yes
+CUST-10562,Male,0,8,Month-to-month,No,No,No,Auto-Debit (Bank),1,207,1656,No
+CUST-10563,Male,0,43,One year,No,No,No,Credit Card,2,392,16856,No
+CUST-10564,Female,0,20,One year,DSL,Yes,No,Auto-Debit (Bank),2,833,16660,No
+CUST-10565,Female,0,39,One year,Fiber optic,Yes,No,Credit Card,1,1087,42393,Yes
+CUST-10566,Female,0,49,Month-to-month,DSL,No,No,Credit Card,2,694,34006,Yes
+CUST-10567,Female,0,64,Two year,No,No,No,UPI,3,333,21312,No
+CUST-10568,Male,0,62,One year,DSL,No,No,UPI,2,654,40548,No
+CUST-10569,Male,0,54,One year,Fiber optic,No,Yes,Auto-Debit (Bank),0,1478,79812,No
+CUST-10570,Female,0,9,One year,DSL,Yes,No,UPI,2,856,7704,No
+CUST-10571,Male,1,37,Two year,DSL,No,No,UPI,2,790,29230,No
+CUST-10572,Male,0,49,One year,DSL,No,Yes,Auto-Debit (Bank),0,813,39837,No
+CUST-10573,Female,0,41,One year,Fiber optic,Yes,No,Net Banking,1,1436,58876,Yes
+CUST-10574,Male,0,17,Two year,Fiber optic,No,Yes,Auto-Debit (Bank),3,1667,28339,No
+CUST-10575,Female,0,21,One year,DSL,No,No,Credit Card,0,643,13503,Yes
+CUST-10576,Male,0,51,Month-to-month,No,No,No,Auto-Debit (Bank),1,292,14892,No
+CUST-10577,Female,0,59,One year,Fiber optic,Yes,No,Credit Card,1,1350,79650,No
+CUST-10578,Female,0,39,Month-to-month,No,No,No,Auto-Debit (Bank),2,312,12168,No
+CUST-10579,Female,0,55,Month-to-month,Fiber optic,No,Yes,Net Banking,0,1143,62865,No
+CUST-10580,Female,1,41,One year,DSL,No,No,Auto-Debit (Bank),0,659,27019,No
+CUST-10581,Male,0,39,Two year,DSL,No,No,Auto-Debit (Bank),0,751,29289,No
+CUST-10582,Female,0,13,Two year,DSL,Yes,No,Auto-Debit (Bank),3,501,6513,No
+CUST-10583,Female,1,64,Month-to-month,No,No,No,Auto-Debit (Bank),3,241,15424,Yes
+CUST-10584,Female,0,11,One year,Fiber optic,No,No,UPI,0,826,9086,Yes
+CUST-10585,Male,1,19,Month-to-month,No,Yes,No,UPI,2,511,9709,No
+CUST-10586,Female,0,11,Two year,Fiber optic,No,Yes,UPI,3,1638,18018,Yes
+CUST-10587,Male,0,46,Two year,DSL,No,No,Net Banking,5,890,40940,No
+CUST-10588,Female,0,45,One year,DSL,No,No,UPI,3,755,33975,No
+CUST-10589,Male,0,1,Two year,DSL,Yes,No,UPI,1,831,831,No
+CUST-10590,Male,0,40,One year,Fiber optic,No,Yes,Credit Card,3,1769,70760,No
+CUST-10591,Female,0,19,One year,No,No,Yes,UPI,2,436,8284,No
+CUST-10592,Male,0,72,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),0,1079,77688,No
+CUST-10593,Female,0,72,Month-to-month,Fiber optic,No,No,UPI,2,1328,95616,No
+CUST-10594,Female,0,61,One year,DSL,No,No,Net Banking,4,491,29951,No
+CUST-10595,Female,1,12,One year,Fiber optic,Yes,No,Credit Card,3,1198,14376,Yes
+CUST-10596,Male,1,61,Month-to-month,No,No,No,Net Banking,2,371,22631,No
+CUST-10597,Male,1,33,Two year,Fiber optic,No,No,Auto-Debit (Bank),3,1357,44781,No
+CUST-10598,Female,0,45,Month-to-month,Fiber optic,No,Yes,Credit Card,3,1548,69660,Yes
+CUST-10599,Female,0,69,Month-to-month,No,Yes,No,UPI,1,511,35259,No
+CUST-10600,Male,0,8,One year,DSL,No,Yes,UPI,1,761,6088,No
+CUST-10601,Female,0,25,One year,Fiber optic,No,No,UPI,4,1448,36200,Yes
+CUST-10602,Female,0,46,One year,DSL,No,No,Auto-Debit (Bank),2,427,19642,No
+CUST-10603,Female,0,30,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),5,673,20190,No
+CUST-10604,Male,0,47,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),3,1194,56118,No
+CUST-10605,Male,0,49,One year,Fiber optic,No,No,UPI,2,861,42189,No
+CUST-10606,Male,0,47,One year,No,Yes,No,Auto-Debit (Bank),0,509,23923,No
+CUST-10607,Female,0,18,Month-to-month,No,No,Yes,Credit Card,2,487,8766,No
+CUST-10608,Female,0,66,One year,DSL,Yes,No,Auto-Debit (Bank),3,717,47322,No
+CUST-10609,Female,1,68,Month-to-month,Fiber optic,No,Yes,Credit Card,4,1340,91120,No
+CUST-10610,Male,0,33,One year,No,No,No,UPI,1,275,9075,Yes
+CUST-10611,Female,0,36,Two year,DSL,No,Yes,Credit Card,1,914,32904,No
+CUST-10612,Female,0,19,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),2,761,14459,No
+CUST-10613,Female,0,28,Month-to-month,Fiber optic,No,No,UPI,5,1160,32480,Yes
+CUST-10614,Female,0,40,Two year,No,Yes,No,UPI,0,406,16240,No
+CUST-10615,Male,0,15,One year,DSL,Yes,No,Auto-Debit (Bank),1,807,12105,No
+CUST-10616,Male,0,41,One year,Fiber optic,No,Yes,Credit Card,3,1241,50881,No
+CUST-10617,Female,0,39,Two year,Fiber optic,No,No,Auto-Debit (Bank),1,1168,45552,No
+CUST-10618,Male,0,2,Two year,No,No,Yes,UPI,2,478,956,No
+CUST-10619,Male,0,63,Two year,Fiber optic,No,No,Net Banking,4,1325,83475,No
+CUST-10620,Female,1,29,One year,No,No,No,Credit Card,3,292,8468,Yes
+CUST-10621,Female,0,66,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,680,44880,No
+CUST-10622,Male,0,51,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),4,654,33354,Yes
+CUST-10623,Female,1,10,Month-to-month,Fiber optic,No,Yes,UPI,4,1583,15830,Yes
+CUST-10624,Male,0,14,One year,Fiber optic,No,No,Auto-Debit (Bank),0,1009,14126,Yes
+CUST-10625,Female,0,51,Month-to-month,No,No,No,UPI,8,320,16320,Yes
+CUST-10626,Male,0,39,Two year,Fiber optic,No,No,Net Banking,3,1229,47931,Yes
+CUST-10627,Female,0,28,One year,DSL,No,No,Auto-Debit (Bank),2,715,20020,No
+CUST-10628,Male,1,3,One year,Fiber optic,No,Yes,Auto-Debit (Bank),3,1382,4146,Yes
+CUST-10629,Male,0,70,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),0,1496,104720,Yes
+CUST-10630,Male,1,27,Month-to-month,Fiber optic,Yes,No,Net Banking,2,1414,38178,Yes
+CUST-10631,Female,0,2,Month-to-month,DSL,Yes,Yes,Credit Card,2,1027,2054,No
+CUST-10632,Male,0,38,Month-to-month,No,No,Yes,Auto-Debit (Bank),1,489,18582,No
+CUST-10633,Male,0,3,Month-to-month,Fiber optic,No,Yes,Credit Card,3,1406,4218,Yes
+CUST-10634,Female,0,16,One year,Fiber optic,No,No,Auto-Debit (Bank),1,1229,19664,Yes
+CUST-10635,Female,0,40,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),3,1407,56280,No
+CUST-10636,Male,1,2,Two year,DSL,Yes,Yes,UPI,1,620,1240,No
+CUST-10637,Male,0,41,One year,Fiber optic,No,No,Auto-Debit (Bank),0,1201,49241,Yes
+CUST-10638,Female,1,12,Month-to-month,No,No,No,UPI,2,369,4428,Yes
+CUST-10639,Female,0,35,Two year,DSL,No,No,Net Banking,0,880,30800,Yes
+CUST-10640,Female,1,65,Two year,DSL,No,Yes,UPI,2,726,47190,No
+CUST-10641,Female,0,55,Month-to-month,Fiber optic,Yes,Yes,Net Banking,4,1129,62095,Yes
+CUST-10642,Female,0,45,One year,No,No,No,Auto-Debit (Bank),1,278,12510,No
+CUST-10643,Male,1,62,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),1,1304,80848,No
+CUST-10644,Female,0,49,Two year,Fiber optic,Yes,Yes,Auto-Debit (Bank),0,1503,73647,No
+CUST-10645,Male,0,25,Two year,DSL,No,No,UPI,3,690,17250,Yes
+CUST-10646,Male,0,23,Month-to-month,DSL,Yes,No,UPI,0,757,17411,Yes
+CUST-10647,Male,0,24,Two year,Fiber optic,Yes,Yes,UPI,1,1871,44904,No
+CUST-10648,Female,1,38,One year,Fiber optic,Yes,Yes,Auto-Debit (Bank),3,1749,66462,Yes
+CUST-10649,Male,0,28,Two year,DSL,Yes,Yes,Auto-Debit (Bank),1,912,25536,No
+CUST-10650,Male,0,21,Month-to-month,Fiber optic,No,Yes,Credit Card,0,1825,38325,Yes
+CUST-10651,Female,0,54,Two year,No,No,No,UPI,1,329,17766,No
+CUST-10652,Male,0,18,Month-to-month,DSL,No,No,UPI,1,788,14184,Yes
+CUST-10653,Male,0,36,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),3,958,34488,Yes
+CUST-10654,Female,0,45,Month-to-month,Fiber optic,Yes,No,Net Banking,1,1388,62460,No
+CUST-10655,Male,0,53,Two year,Fiber optic,Yes,No,Credit Card,3,1010,53530,No
+CUST-10656,Male,0,30,Two year,DSL,No,Yes,Auto-Debit (Bank),2,1013,30390,No
+CUST-10657,Male,0,60,Two year,DSL,No,No,Auto-Debit (Bank),2,646,38760,No
+CUST-10658,Female,0,32,Two year,Fiber optic,Yes,No,UPI,1,1289,41248,No
+CUST-10659,Female,0,67,Month-to-month,DSL,No,No,Net Banking,2,858,57486,No
+CUST-10660,Female,0,67,Month-to-month,No,No,Yes,Credit Card,4,432,28944,No
+CUST-10661,Male,0,28,Month-to-month,Fiber optic,No,No,UPI,0,1068,29904,Yes
+CUST-10662,Male,0,44,Month-to-month,No,No,No,Auto-Debit (Bank),2,292,12848,No
+CUST-10663,Female,0,41,Month-to-month,Fiber optic,Yes,No,UPI,1,1531,62771,Yes
+CUST-10664,Male,0,63,Month-to-month,Fiber optic,No,Yes,Net Banking,1,1185,74655,No
+CUST-10665,Male,0,23,Month-to-month,Fiber optic,Yes,No,UPI,3,1557,35811,Yes
+CUST-10666,Female,0,48,Month-to-month,Fiber optic,No,No,Credit Card,2,1505,72240,Yes
+CUST-10667,Female,0,32,Month-to-month,Fiber optic,Yes,No,UPI,3,911,29152,Yes
+CUST-10668,Male,0,57,Month-to-month,Fiber optic,No,No,Credit Card,2,1482,84474,No
+CUST-10669,Male,0,33,Two year,No,Yes,Yes,Credit Card,2,521,17193,No
+CUST-10670,Male,0,24,One year,No,No,Yes,Credit Card,1,366,8784,Yes
+CUST-10671,Female,1,39,Two year,DSL,No,Yes,Auto-Debit (Bank),3,412,16068,No
+CUST-10672,Female,0,34,Month-to-month,Fiber optic,No,No,Net Banking,5,1458,49572,Yes
+CUST-10673,Female,0,56,Month-to-month,Fiber optic,No,Yes,UPI,1,1279,71624,Yes
+CUST-10674,Female,0,28,Two year,Fiber optic,No,No,UPI,3,1245,34860,No
+CUST-10675,Male,0,37,Month-to-month,DSL,No,No,UPI,1,749,27713,Yes
+CUST-10676,Female,0,7,Month-to-month,No,No,Yes,Net Banking,1,497,3479,Yes
+CUST-10677,Female,1,68,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1324,90032,No
+CUST-10678,Female,0,37,Month-to-month,Fiber optic,No,No,Credit Card,1,1328,49136,Yes
+CUST-10679,Female,0,56,Month-to-month,DSL,No,No,Credit Card,2,556,31136,Yes
+CUST-10680,Female,0,65,Month-to-month,Fiber optic,No,No,UPI,2,1005,65325,No
+CUST-10681,Male,0,65,One year,Fiber optic,No,No,UPI,1,1066,69290,No
+CUST-10682,Male,0,47,Month-to-month,DSL,No,Yes,UPI,4,753,35391,No
+CUST-10683,Female,0,20,Month-to-month,DSL,No,No,Auto-Debit (Bank),5,463,9260,Yes
+CUST-10684,Male,0,19,Two year,Fiber optic,No,Yes,UPI,2,1398,26562,No
+CUST-10685,Female,0,29,Month-to-month,Fiber optic,Yes,No,UPI,1,1311,38019,Yes
+CUST-10686,Female,0,60,Month-to-month,No,No,Yes,Net Banking,2,402,24120,No
+CUST-10687,Male,0,18,Two year,Fiber optic,No,No,Net Banking,3,1605,28890,Yes
+CUST-10688,Male,0,35,Month-to-month,Fiber optic,No,No,UPI,0,1067,37345,Yes
+CUST-10689,Female,0,43,Month-to-month,Fiber optic,No,No,UPI,1,917,39431,No
+CUST-10690,Female,0,11,Month-to-month,Fiber optic,Yes,Yes,UPI,4,1364,15004,Yes
+CUST-10691,Female,0,49,Month-to-month,Fiber optic,No,No,Credit Card,4,699,34251,Yes
+CUST-10692,Male,0,38,One year,DSL,No,No,Credit Card,0,740,28120,No
+CUST-10693,Female,0,64,Two year,Fiber optic,No,No,UPI,4,957,61248,No
+CUST-10694,Female,0,69,Month-to-month,Fiber optic,Yes,Yes,UPI,2,1631,112539,No
+CUST-10695,Female,0,8,One year,DSL,No,No,Credit Card,2,893,7144,Yes
+CUST-10696,Male,0,34,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,733,24922,No
+CUST-10697,Female,0,48,Month-to-month,No,Yes,Yes,UPI,3,529,25392,Yes
+CUST-10698,Female,0,56,One year,No,Yes,No,Auto-Debit (Bank),0,437,24472,No
+CUST-10699,Male,0,65,Month-to-month,Fiber optic,Yes,No,UPI,1,1274,82810,No
+CUST-10700,Female,0,31,Month-to-month,DSL,No,No,UPI,1,887,27497,No
+CUST-10701,Female,1,4,Month-to-month,Fiber optic,Yes,Yes,Credit Card,2,1096,4384,No
+CUST-10702,Male,0,50,Month-to-month,No,Yes,No,Credit Card,0,357,17850,No
+CUST-10703,Female,0,69,Month-to-month,DSL,No,No,Auto-Debit (Bank),2,869,59961,Yes
+CUST-10704,Male,0,30,Two year,No,Yes,No,Net Banking,2,324,9720,No
+CUST-10705,Male,1,59,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),1,904,53336,Yes
+CUST-10706,Female,0,67,Month-to-month,Fiber optic,No,No,Credit Card,2,1324,88708,Yes
+CUST-10707,Female,0,45,Month-to-month,DSL,No,No,Auto-Debit (Bank),2,397,17865,No
+CUST-10708,Female,0,4,One year,No,No,Yes,Net Banking,1,483,1932,No
+CUST-10709,Female,0,26,One year,No,No,No,Net Banking,2,283,7358,No
+CUST-10710,Male,0,27,One year,Fiber optic,No,No,UPI,1,1221,32967,Yes
+CUST-10711,Female,1,46,Two year,DSL,No,Yes,Net Banking,3,677,31142,No
+CUST-10712,Male,0,64,Two year,Fiber optic,Yes,Yes,Credit Card,0,1538,98432,No
+CUST-10713,Female,0,51,Month-to-month,Fiber optic,Yes,No,Credit Card,1,1017,51867,Yes
+CUST-10714,Female,0,50,One year,Fiber optic,No,No,UPI,1,963,48150,No
+CUST-10715,Female,0,6,Two year,Fiber optic,No,No,Credit Card,4,1360,8160,Yes
+CUST-10716,Male,0,59,Two year,DSL,No,No,Credit Card,3,727,42893,No
+CUST-10717,Female,0,15,Two year,Fiber optic,No,Yes,UPI,0,1483,22245,No
+CUST-10718,Female,0,30,Month-to-month,No,No,No,Net Banking,1,284,8520,Yes
+CUST-10719,Female,0,42,Month-to-month,Fiber optic,Yes,No,UPI,2,1769,74298,No
+CUST-10720,Female,0,37,Month-to-month,Fiber optic,Yes,No,UPI,0,1134,41958,Yes
+CUST-10721,Male,0,42,One year,Fiber optic,No,Yes,Auto-Debit (Bank),2,1292,54264,No
+CUST-10722,Female,1,35,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),2,1282,44870,Yes
+CUST-10723,Male,0,6,Month-to-month,Fiber optic,No,Yes,Credit Card,0,1207,7242,Yes
+CUST-10724,Male,1,68,Two year,Fiber optic,Yes,No,UPI,1,1364,92752,No
+CUST-10725,Male,0,18,Month-to-month,DSL,No,No,Net Banking,4,748,13464,Yes
+CUST-10726,Male,0,29,Two year,Fiber optic,No,No,UPI,1,1439,41731,No
+CUST-10727,Male,0,59,Month-to-month,Fiber optic,Yes,Yes,UPI,2,1675,98825,No
+CUST-10728,Male,0,47,Month-to-month,Fiber optic,No,No,UPI,2,1156,54332,No
+CUST-10729,Female,0,17,Month-to-month,No,No,No,Auto-Debit (Bank),0,294,4998,Yes
+CUST-10730,Male,0,22,One year,No,No,No,Net Banking,2,367,8074,No
+CUST-10731,Male,0,68,Month-to-month,DSL,No,No,Credit Card,1,768,52224,No
+CUST-10732,Male,0,69,Month-to-month,Fiber optic,Yes,No,Credit Card,1,1098,75762,No
+CUST-10733,Female,1,37,Two year,Fiber optic,No,No,UPI,3,1224,45288,No
+CUST-10734,Female,1,49,Month-to-month,No,Yes,No,Auto-Debit (Bank),2,406,19894,No
+CUST-10735,Male,0,13,One year,Fiber optic,No,No,Auto-Debit (Bank),4,1165,15145,No
+CUST-10736,Female,0,34,One year,Fiber optic,No,Yes,Auto-Debit (Bank),2,1041,35394,Yes
+CUST-10737,Male,0,53,Month-to-month,Fiber optic,No,No,UPI,2,1096,58088,No
+CUST-10738,Male,0,51,One year,Fiber optic,No,No,Credit Card,1,1652,84252,No
+CUST-10739,Female,0,3,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),2,1493,4479,No
+CUST-10740,Male,0,42,One year,DSL,No,No,Credit Card,2,784,32928,No
+CUST-10741,Female,0,32,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),4,1503,48096,Yes
+CUST-10742,Female,1,51,One year,DSL,No,No,UPI,3,1049,53499,No
+CUST-10743,Male,0,46,Month-to-month,Fiber optic,No,No,Credit Card,2,1109,51014,Yes
+CUST-10744,Male,0,21,One year,Fiber optic,No,Yes,UPI,1,1527,32067,No
+CUST-10745,Female,0,44,Month-to-month,No,No,No,Net Banking,0,300,13200,No
+CUST-10746,Male,0,11,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),5,1230,13530,No
+CUST-10747,Male,0,68,Month-to-month,No,No,No,UPI,4,261,17748,No
+CUST-10748,Male,1,1,Month-to-month,DSL,Yes,Yes,Net Banking,2,888,888,Yes
+CUST-10749,Female,0,63,Two year,Fiber optic,Yes,Yes,Auto-Debit (Bank),2,1010,63630,No
+CUST-10750,Female,1,24,Month-to-month,No,Yes,No,UPI,4,524,12576,No
+CUST-10751,Male,0,13,Two year,Fiber optic,No,No,Auto-Debit (Bank),3,1179,15327,Yes
+CUST-10752,Female,0,11,Two year,No,No,No,UPI,6,285,3135,No
+CUST-10753,Female,0,51,One year,Fiber optic,No,No,Credit Card,0,1203,61353,No
+CUST-10754,Female,0,17,Month-to-month,No,No,Yes,Credit Card,3,390,6630,Yes
+CUST-10755,Female,1,24,Month-to-month,Fiber optic,No,Yes,Net Banking,0,1609,38616,No
+CUST-10756,Female,1,19,Two year,DSL,No,No,Auto-Debit (Bank),2,578,10982,No
+CUST-10757,Male,0,37,Month-to-month,DSL,Yes,Yes,Auto-Debit (Bank),1,1011,37407,No
+CUST-10758,Male,0,8,Month-to-month,No,Yes,No,Credit Card,4,405,3240,Yes
+CUST-10759,Male,0,28,One year,No,No,No,UPI,3,312,8736,No
+CUST-10760,Female,1,5,Two year,DSL,No,No,Auto-Debit (Bank),4,798,3990,No
+CUST-10761,Female,0,17,Two year,No,No,No,Auto-Debit (Bank),0,281,4777,No
+CUST-10762,Male,0,36,Month-to-month,Fiber optic,Yes,No,UPI,1,1060,38160,Yes
+CUST-10763,Female,0,19,One year,Fiber optic,No,No,Auto-Debit (Bank),1,1067,20273,Yes
+CUST-10764,Male,0,64,Month-to-month,Fiber optic,Yes,Yes,Credit Card,0,1478,94592,No
+CUST-10765,Male,0,11,Month-to-month,Fiber optic,Yes,Yes,Credit Card,4,1428,15708,Yes
+CUST-10766,Male,0,54,Two year,Fiber optic,Yes,Yes,UPI,1,1795,96930,No
+CUST-10767,Female,1,45,Month-to-month,DSL,Yes,No,UPI,2,963,43335,Yes
+CUST-10768,Female,0,47,Month-to-month,Fiber optic,Yes,No,UPI,2,1542,72474,Yes
+CUST-10769,Male,0,12,Month-to-month,DSL,Yes,No,Net Banking,0,964,11568,Yes
+CUST-10770,Male,1,21,Two year,Fiber optic,No,Yes,UPI,0,1612,33852,No
+CUST-10771,Male,0,11,Two year,Fiber optic,Yes,No,Credit Card,2,1427,15697,No
+CUST-10772,Male,1,5,One year,DSL,Yes,No,UPI,2,803,4015,No
+CUST-10773,Female,0,56,One year,DSL,Yes,Yes,Auto-Debit (Bank),0,831,46536,No
+CUST-10774,Female,0,20,Month-to-month,DSL,No,No,UPI,1,1026,20520,Yes
+CUST-10775,Male,1,41,Month-to-month,DSL,Yes,Yes,Credit Card,1,703,28823,Yes
+CUST-10776,Male,0,46,Month-to-month,Fiber optic,No,No,UPI,0,1189,54694,No
+CUST-10777,Female,0,12,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),3,754,9048,Yes
+CUST-10778,Female,0,70,Month-to-month,Fiber optic,Yes,No,UPI,3,1605,112350,No
+CUST-10779,Male,0,17,Two year,Fiber optic,No,No,Credit Card,2,886,15062,No
+CUST-10780,Male,0,19,Month-to-month,Fiber optic,Yes,No,Net Banking,2,1222,23218,No
+CUST-10781,Male,0,26,Month-to-month,Fiber optic,No,No,UPI,1,1456,37856,Yes
+CUST-10782,Female,1,48,Month-to-month,Fiber optic,No,No,Net Banking,3,1278,61344,No
+CUST-10783,Female,0,52,Month-to-month,No,Yes,No,Auto-Debit (Bank),4,510,26520,No
+CUST-10784,Female,0,70,Two year,No,Yes,No,UPI,1,458,32060,No
+CUST-10785,Male,0,55,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),2,1393,76615,Yes
+CUST-10786,Male,0,33,Month-to-month,Fiber optic,No,No,UPI,2,820,27060,Yes
+CUST-10787,Female,0,62,One year,Fiber optic,Yes,Yes,Credit Card,0,1390,86180,No
+CUST-10788,Female,1,23,Month-to-month,Fiber optic,No,Yes,Credit Card,4,1752,40296,Yes
+CUST-10789,Male,0,15,Month-to-month,No,No,No,UPI,3,320,4800,Yes
+CUST-10790,Female,0,27,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),2,1119,30213,Yes
+CUST-10791,Female,0,64,One year,DSL,Yes,Yes,Credit Card,3,972,62208,No
+CUST-10792,Male,0,51,Two year,Fiber optic,No,No,Net Banking,3,1177,60027,No
+CUST-10793,Female,0,53,One year,No,No,No,Auto-Debit (Bank),2,288,15264,No
+CUST-10794,Male,0,51,Month-to-month,Fiber optic,Yes,No,Net Banking,4,1450,73950,Yes
+CUST-10795,Male,0,47,Two year,DSL,No,Yes,Auto-Debit (Bank),2,956,44932,No
+CUST-10796,Male,0,4,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),0,1392,5568,Yes
+CUST-10797,Male,0,7,Month-to-month,DSL,No,Yes,Credit Card,2,838,5866,Yes
+CUST-10798,Male,0,35,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),2,1243,43505,Yes
+CUST-10799,Male,0,48,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),2,1292,62016,No
+CUST-10800,Male,0,72,Month-to-month,No,No,Yes,Auto-Debit (Bank),3,519,37368,No
+CUST-10801,Female,0,45,One year,No,No,No,Credit Card,2,404,18180,No
+CUST-10802,Male,0,72,Two year,No,No,No,Credit Card,3,252,18144,No
+CUST-10803,Male,0,19,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),1,1100,20900,No
+CUST-10804,Female,0,63,Month-to-month,DSL,No,Yes,UPI,1,529,33327,No
+CUST-10805,Female,0,38,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),0,1205,45790,Yes
+CUST-10806,Female,1,67,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),6,1215,81405,No
+CUST-10807,Male,0,59,One year,Fiber optic,No,No,UPI,2,1857,109563,No
+CUST-10808,Female,0,69,Month-to-month,DSL,Yes,Yes,Credit Card,6,1055,72795,Yes
+CUST-10809,Male,1,13,Two year,Fiber optic,No,Yes,Auto-Debit (Bank),2,1767,22971,Yes
+CUST-10810,Male,0,47,Month-to-month,Fiber optic,No,No,UPI,1,882,41454,No
+CUST-10811,Male,0,61,Month-to-month,DSL,Yes,No,UPI,1,739,45079,No
+CUST-10812,Male,0,31,Month-to-month,DSL,Yes,No,UPI,0,1060,32860,Yes
+CUST-10813,Female,0,22,Month-to-month,Fiber optic,Yes,Yes,Net Banking,2,1266,27852,Yes
+CUST-10814,Female,0,43,Month-to-month,Fiber optic,Yes,No,UPI,2,1261,54223,Yes
+CUST-10815,Male,1,67,One year,Fiber optic,No,No,UPI,3,1022,68474,No
+CUST-10816,Male,0,54,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),2,1272,68688,Yes
+CUST-10817,Male,0,10,One year,Fiber optic,No,No,UPI,0,1489,14890,Yes
+CUST-10818,Female,0,42,Month-to-month,DSL,No,No,UPI,1,684,28728,Yes
+CUST-10819,Male,1,64,Month-to-month,DSL,Yes,Yes,UPI,2,724,46336,No
+CUST-10820,Male,0,21,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),2,606,12726,Yes
+CUST-10821,Female,0,66,Two year,Fiber optic,No,No,Auto-Debit (Bank),2,1222,80652,No
+CUST-10822,Female,0,41,Month-to-month,No,No,No,UPI,0,313,12833,Yes
+CUST-10823,Male,0,24,One year,Fiber optic,Yes,No,Auto-Debit (Bank),3,1090,26160,Yes
+CUST-10824,Female,1,35,Month-to-month,Fiber optic,Yes,Yes,Net Banking,3,1568,54880,Yes
+CUST-10825,Female,1,56,Two year,DSL,No,Yes,UPI,3,728,40768,No
+CUST-10826,Male,0,30,Month-to-month,Fiber optic,No,No,UPI,1,951,28530,No
+CUST-10827,Female,1,57,One year,Fiber optic,No,Yes,UPI,3,1636,93252,Yes
+CUST-10828,Male,0,47,One year,No,No,No,Auto-Debit (Bank),1,349,16403,No
+CUST-10829,Female,1,35,Two year,Fiber optic,Yes,No,Credit Card,1,1426,49910,No
+CUST-10830,Male,0,19,Month-to-month,DSL,No,Yes,UPI,1,699,13281,No
+CUST-10831,Male,0,8,Month-to-month,Fiber optic,Yes,No,Credit Card,2,1267,10136,Yes
+CUST-10832,Male,0,26,Month-to-month,DSL,Yes,No,UPI,3,1121,29146,Yes
+CUST-10833,Female,0,71,Two year,Fiber optic,No,No,Auto-Debit (Bank),4,1352,95992,No
+CUST-10834,Male,0,30,One year,Fiber optic,Yes,Yes,Credit Card,2,1619,48570,No
+CUST-10835,Female,0,7,Two year,DSL,No,Yes,UPI,1,924,6468,No
+CUST-10836,Male,0,67,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),4,1138,76246,Yes
+CUST-10837,Male,0,65,Month-to-month,Fiber optic,Yes,Yes,UPI,2,1718,111670,No
+CUST-10838,Female,0,36,Month-to-month,Fiber optic,No,No,Credit Card,0,953,34308,No
+CUST-10839,Male,0,25,Two year,Fiber optic,No,Yes,UPI,0,1155,28875,No
+CUST-10840,Male,1,37,One year,Fiber optic,No,No,Credit Card,1,947,35039,No
+CUST-10841,Female,0,1,Two year,Fiber optic,Yes,No,UPI,0,1349,1349,No
+CUST-10842,Male,0,15,Month-to-month,No,Yes,No,Net Banking,1,348,5220,No
+CUST-10843,Male,0,37,One year,Fiber optic,No,Yes,UPI,3,1177,43549,No
+CUST-10844,Male,1,13,One year,DSL,Yes,No,Credit Card,2,753,9789,No
+CUST-10845,Male,0,8,Month-to-month,Fiber optic,Yes,Yes,UPI,3,1412,11296,Yes
+CUST-10846,Female,0,5,Two year,Fiber optic,No,No,Net Banking,3,827,4135,No
+CUST-10847,Female,0,60,Two year,No,Yes,Yes,UPI,2,566,33960,No
+CUST-10848,Male,1,1,Two year,Fiber optic,No,No,UPI,0,1511,1511,Yes
+CUST-10849,Female,0,36,One year,No,Yes,No,Auto-Debit (Bank),1,475,17100,No
+CUST-10850,Male,0,35,Month-to-month,Fiber optic,No,Yes,UPI,1,1733,60655,Yes
+CUST-10851,Female,0,66,Month-to-month,DSL,No,No,UPI,1,793,52338,No
+CUST-10852,Male,1,63,Two year,DSL,Yes,Yes,Net Banking,1,728,45864,No
+CUST-10853,Male,0,23,Month-to-month,No,Yes,No,Net Banking,0,459,10557,Yes
+CUST-10854,Male,0,9,One year,DSL,No,No,UPI,0,776,6984,Yes
+CUST-10855,Male,1,34,One year,DSL,No,Yes,Net Banking,1,960,32640,Yes
+CUST-10856,Male,0,46,One year,Fiber optic,No,No,Auto-Debit (Bank),1,1101,50646,No
+CUST-10857,Male,0,4,Two year,Fiber optic,Yes,Yes,UPI,0,1006,4024,No
+CUST-10858,Female,0,30,Month-to-month,No,Yes,No,Credit Card,5,467,14010,Yes
+CUST-10859,Male,0,72,Month-to-month,Fiber optic,No,Yes,Credit Card,1,1065,76680,No
+CUST-10860,Female,0,3,Month-to-month,Fiber optic,No,No,Net Banking,3,958,2874,Yes
+CUST-10861,Male,0,14,Month-to-month,DSL,No,No,UPI,0,706,9884,No
+CUST-10862,Female,0,60,Month-to-month,Fiber optic,No,No,Credit Card,2,1175,70500,Yes
+CUST-10863,Female,0,45,Month-to-month,No,No,Yes,UPI,0,619,27855,Yes
+CUST-10864,Female,1,34,Two year,DSL,No,No,UPI,1,787,26758,No
+CUST-10865,Male,0,45,Two year,DSL,Yes,No,UPI,1,577,25965,No
+CUST-10866,Male,1,61,Month-to-month,No,No,No,Net Banking,2,305,18605,Yes
+CUST-10867,Female,0,16,Month-to-month,Fiber optic,No,Yes,Credit Card,2,1666,26656,Yes
+CUST-10868,Male,1,66,Two year,Fiber optic,Yes,Yes,Credit Card,2,1087,71742,No
+CUST-10869,Female,0,40,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),1,1877,75080,No
+CUST-10870,Male,0,17,Month-to-month,Fiber optic,No,No,UPI,4,1096,18632,Yes
+CUST-10871,Female,0,34,Month-to-month,DSL,No,Yes,UPI,1,698,23732,No
+CUST-10872,Female,1,16,One year,No,No,No,UPI,1,268,4288,No
+CUST-10873,Male,0,60,Month-to-month,Fiber optic,No,Yes,UPI,1,1332,79920,No
+CUST-10874,Female,0,66,Two year,Fiber optic,Yes,No,Credit Card,1,1385,91410,No
+CUST-10875,Male,0,66,Month-to-month,No,No,No,Auto-Debit (Bank),0,297,19602,No
+CUST-10876,Female,0,13,Month-to-month,Fiber optic,No,No,UPI,4,1058,13754,Yes
+CUST-10877,Female,0,56,Month-to-month,DSL,No,No,UPI,2,902,50512,Yes
+CUST-10878,Male,0,31,Month-to-month,Fiber optic,No,Yes,UPI,3,1631,50561,Yes
+CUST-10879,Male,0,34,One year,No,Yes,Yes,Auto-Debit (Bank),4,443,15062,No
+CUST-10880,Male,0,39,One year,DSL,No,Yes,Net Banking,3,693,27027,No
+CUST-10881,Female,0,67,One year,DSL,No,No,Auto-Debit (Bank),1,1066,71422,No
+CUST-10882,Male,0,8,One year,DSL,No,No,Credit Card,3,839,6712,Yes
+CUST-10883,Female,0,55,Two year,Fiber optic,No,No,Auto-Debit (Bank),1,1403,77165,No
+CUST-10884,Female,0,27,Two year,Fiber optic,No,No,UPI,0,793,21411,No
+CUST-10885,Male,0,53,One year,No,No,No,UPI,3,220,11660,Yes
+CUST-10886,Male,0,39,Month-to-month,Fiber optic,No,No,Net Banking,1,1473,57447,Yes
+CUST-10887,Female,0,65,Month-to-month,DSL,No,No,Credit Card,2,992,64480,No
+CUST-10888,Female,0,17,Month-to-month,No,No,Yes,UPI,3,327,5559,Yes
+CUST-10889,Male,0,30,One year,DSL,No,No,Auto-Debit (Bank),0,719,21570,Yes
+CUST-10890,Male,0,53,Month-to-month,DSL,No,No,Auto-Debit (Bank),3,696,36888,No
+CUST-10891,Male,0,13,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,681,8853,Yes
+CUST-10892,Male,0,21,Two year,No,Yes,No,Net Banking,2,376,7896,No
+CUST-10893,Male,0,19,Two year,Fiber optic,No,Yes,Auto-Debit (Bank),0,645,12255,No
+CUST-10894,Female,0,53,Two year,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1410,74730,No
+CUST-10895,Female,0,19,Month-to-month,Fiber optic,No,No,UPI,0,1311,24909,Yes
+CUST-10896,Female,0,57,One year,DSL,No,No,UPI,1,762,43434,No
+CUST-10897,Female,0,25,Month-to-month,Fiber optic,No,Yes,UPI,3,1574,39350,No
+CUST-10898,Male,0,31,Month-to-month,DSL,No,No,UPI,3,744,23064,Yes
+CUST-10899,Male,1,55,Month-to-month,Fiber optic,Yes,No,Credit Card,2,1506,82830,No
+CUST-10900,Male,0,23,Month-to-month,DSL,No,No,Credit Card,1,796,18308,No
+CUST-10901,Female,0,32,Month-to-month,Fiber optic,No,Yes,UPI,1,995,31840,No
+CUST-10902,Female,0,62,Two year,DSL,No,No,Credit Card,4,560,34720,No
+CUST-10903,Male,0,10,Month-to-month,DSL,Yes,No,UPI,4,789,7890,Yes
+CUST-10904,Male,0,72,One year,Fiber optic,No,No,UPI,1,1451,104472,No
+CUST-10905,Female,0,54,One year,Fiber optic,No,No,UPI,3,820,44280,No
+CUST-10906,Female,0,52,Month-to-month,DSL,No,No,UPI,1,713,37076,Yes
+CUST-10907,Male,0,20,Month-to-month,DSL,No,No,UPI,1,958,19160,Yes
+CUST-10908,Male,0,32,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1173,37536,Yes
+CUST-10909,Female,0,14,One year,No,No,No,Auto-Debit (Bank),2,223,3122,No
+CUST-10910,Male,0,50,Month-to-month,DSL,No,No,Net Banking,1,709,35450,No
+CUST-10911,Male,0,28,Month-to-month,No,No,Yes,UPI,3,511,14308,No
+CUST-10912,Male,1,53,Month-to-month,Fiber optic,Yes,No,UPI,2,1337,70861,No
+CUST-10913,Female,0,24,One year,Fiber optic,No,No,UPI,0,1161,27864,Yes
+CUST-10914,Female,0,22,Two year,No,No,No,Auto-Debit (Bank),0,212,4664,No
+CUST-10915,Female,0,30,Month-to-month,DSL,Yes,Yes,UPI,1,1086,32580,No
+CUST-10916,Female,0,63,One year,DSL,Yes,No,Credit Card,1,800,50400,No
+CUST-10917,Female,1,4,One year,Fiber optic,No,Yes,Auto-Debit (Bank),2,1512,6048,No
+CUST-10918,Female,0,59,Two year,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1357,80063,No
+CUST-10919,Female,1,8,Two year,Fiber optic,No,No,Auto-Debit (Bank),2,1606,12848,Yes
+CUST-10920,Male,0,12,One year,Fiber optic,Yes,No,UPI,3,866,10392,No
+CUST-10921,Male,1,31,One year,Fiber optic,No,No,UPI,1,1069,33139,Yes
+CUST-10922,Male,0,34,Two year,Fiber optic,Yes,Yes,UPI,1,1175,39950,No
+CUST-10923,Male,0,49,Month-to-month,No,Yes,No,Auto-Debit (Bank),2,442,21658,No
+CUST-10924,Male,0,57,Month-to-month,Fiber optic,No,Yes,UPI,2,1070,60990,No
+CUST-10925,Male,0,26,Month-to-month,DSL,No,No,UPI,3,599,15574,Yes
+CUST-10926,Male,0,18,Two year,No,Yes,No,Net Banking,1,475,8550,No
+CUST-10927,Female,0,38,Two year,DSL,No,No,UPI,4,688,26144,No
+CUST-10928,Female,0,50,Month-to-month,Fiber optic,No,Yes,Credit Card,3,1445,72250,Yes
+CUST-10929,Male,0,8,One year,DSL,No,Yes,Credit Card,1,722,5776,No
+CUST-10930,Male,0,41,Month-to-month,DSL,No,No,UPI,0,687,28167,Yes
+CUST-10931,Female,0,6,Month-to-month,DSL,No,Yes,UPI,3,756,4536,Yes
+CUST-10932,Male,0,69,Two year,DSL,No,No,UPI,2,424,29256,No
+CUST-10933,Male,0,44,Month-to-month,No,No,No,Credit Card,3,346,15224,Yes
+CUST-10934,Female,0,64,Month-to-month,DSL,Yes,Yes,Credit Card,1,807,51648,No
+CUST-10935,Male,0,29,One year,Fiber optic,No,No,Credit Card,2,882,25578,No
+CUST-10936,Female,0,28,One year,DSL,No,No,Net Banking,4,601,16828,No
+CUST-10937,Male,0,11,Month-to-month,Fiber optic,No,Yes,Credit Card,1,1428,15708,No
+CUST-10938,Female,0,65,One year,No,No,Yes,UPI,3,420,27300,No
+CUST-10939,Female,0,19,One year,Fiber optic,No,Yes,UPI,3,1255,23845,Yes
+CUST-10940,Female,0,9,Month-to-month,Fiber optic,No,No,Credit Card,3,1129,10161,Yes
+CUST-10941,Male,0,27,Month-to-month,DSL,No,No,UPI,4,925,24975,Yes
+CUST-10942,Female,0,34,One year,DSL,No,Yes,UPI,4,1084,36856,No
+CUST-10943,Male,0,44,Month-to-month,Fiber optic,No,Yes,Credit Card,2,1557,68508,No
+CUST-10944,Male,1,68,Two year,Fiber optic,No,No,Auto-Debit (Bank),2,1283,87244,No
+CUST-10945,Male,0,15,Two year,No,No,No,Net Banking,3,266,3990,No
+CUST-10946,Male,0,51,Two year,Fiber optic,Yes,No,Credit Card,0,1453,74103,No
+CUST-10947,Female,0,13,Month-to-month,No,No,No,UPI,1,267,3471,Yes
+CUST-10948,Female,0,49,Two year,Fiber optic,No,Yes,Net Banking,2,1420,69580,No
+CUST-10949,Male,0,70,Month-to-month,DSL,No,No,UPI,0,475,33250,No
+CUST-10950,Male,1,56,Month-to-month,No,Yes,No,UPI,2,429,24024,No
+CUST-10951,Female,0,51,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),4,1182,60282,Yes
+CUST-10952,Male,0,37,Month-to-month,Fiber optic,No,No,UPI,2,985,36445,Yes
+CUST-10953,Female,1,17,One year,Fiber optic,No,No,Auto-Debit (Bank),3,903,15351,Yes
+CUST-10954,Male,0,58,Month-to-month,DSL,No,No,UPI,4,710,41180,No
+CUST-10955,Male,0,29,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),3,764,22156,No
+CUST-10956,Female,0,33,One year,DSL,Yes,No,UPI,0,615,20295,No
+CUST-10957,Male,0,60,Month-to-month,Fiber optic,Yes,No,Credit Card,1,1301,78060,Yes
+CUST-10958,Female,0,55,One year,Fiber optic,No,No,Credit Card,4,1483,81565,No
+CUST-10959,Male,1,10,Month-to-month,Fiber optic,No,Yes,UPI,2,1180,11800,Yes
+CUST-10960,Male,0,47,Two year,Fiber optic,Yes,Yes,UPI,0,1426,67022,No
+CUST-10961,Male,0,23,Two year,DSL,Yes,Yes,UPI,2,789,18147,No
+CUST-10962,Female,0,21,Month-to-month,No,Yes,No,UPI,2,353,7413,No
+CUST-10963,Male,0,13,Month-to-month,DSL,No,Yes,Credit Card,2,1083,14079,Yes
+CUST-10964,Male,0,33,Month-to-month,Fiber optic,Yes,No,Credit Card,1,1373,45309,Yes
+CUST-10965,Male,0,24,Two year,No,No,No,UPI,1,220,5280,No
+CUST-10966,Male,0,11,Month-to-month,DSL,No,No,UPI,0,832,9152,Yes
+CUST-10967,Female,0,17,Month-to-month,No,Yes,No,UPI,0,493,8381,Yes
+CUST-10968,Female,0,68,Month-to-month,DSL,No,No,Auto-Debit (Bank),0,717,48756,No
+CUST-10969,Male,0,47,Month-to-month,Fiber optic,Yes,Yes,UPI,0,1005,47235,No
+CUST-10970,Female,0,25,Month-to-month,Fiber optic,No,Yes,Net Banking,2,1243,31075,Yes
+CUST-10971,Male,0,21,Two year,DSL,Yes,No,Credit Card,5,616,12936,No
+CUST-10972,Male,0,12,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),2,1313,15756,Yes
+CUST-10973,Male,1,37,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),3,1686,62382,Yes
+CUST-10974,Female,0,42,Two year,DSL,Yes,No,Net Banking,2,660,27720,No
+CUST-10975,Female,0,17,Two year,DSL,Yes,Yes,Auto-Debit (Bank),0,1100,18700,No
+CUST-10976,Female,0,48,Month-to-month,DSL,No,Yes,UPI,1,1100,52800,Yes
+CUST-10977,Female,0,28,Month-to-month,Fiber optic,Yes,Yes,UPI,0,1298,36344,Yes
+CUST-10978,Female,0,41,Month-to-month,Fiber optic,No,No,Credit Card,3,1432,58712,Yes
+CUST-10979,Female,0,47,Two year,DSL,No,Yes,Credit Card,1,866,40702,No
+CUST-10980,Female,0,18,Month-to-month,No,No,Yes,Credit Card,4,479,8622,Yes
+CUST-10981,Female,0,71,Two year,DSL,No,Yes,Net Banking,5,755,53605,No
+CUST-10982,Female,0,13,One year,No,No,Yes,Net Banking,3,458,5954,No
+CUST-10983,Male,0,13,One year,DSL,No,No,Net Banking,1,458,5954,No
+CUST-10984,Female,1,31,Month-to-month,DSL,No,Yes,UPI,2,631,19561,Yes
+CUST-10985,Female,0,2,Month-to-month,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1198,2396,Yes
+CUST-10986,Female,0,16,Month-to-month,DSL,Yes,No,Credit Card,2,825,13200,No
+CUST-10987,Female,0,9,Month-to-month,DSL,No,Yes,Credit Card,0,900,8100,No
+CUST-10988,Female,0,38,One year,DSL,No,No,Auto-Debit (Bank),1,980,37240,No
+CUST-10989,Female,0,54,Two year,DSL,No,No,UPI,2,715,38610,Yes
+CUST-10990,Female,0,56,One year,DSL,Yes,Yes,Credit Card,0,1067,59752,No
+CUST-10991,Female,1,45,One year,Fiber optic,No,No,Credit Card,2,1049,47205,No
+CUST-10992,Female,0,34,Month-to-month,DSL,Yes,Yes,UPI,1,1092,37128,Yes
+CUST-10993,Female,0,9,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),3,1276,11484,Yes
+CUST-10994,Female,0,8,Month-to-month,DSL,No,No,UPI,3,710,5680,Yes
+CUST-10995,Male,0,7,One year,Fiber optic,Yes,Yes,UPI,0,1534,10738,Yes
+CUST-10996,Male,0,36,Two year,Fiber optic,No,No,UPI,1,1690,60840,No
+CUST-10997,Female,0,18,One year,Fiber optic,No,No,Auto-Debit (Bank),1,1283,23094,Yes
+CUST-10998,Female,0,3,Month-to-month,DSL,No,No,Auto-Debit (Bank),4,357,1071,Yes
+CUST-10999,Male,1,28,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,817,22876,Yes
+CUST-11000,Female,0,70,One year,Fiber optic,Yes,No,Credit Card,2,1273,89110,No
+CUST-11001,Male,0,44,Month-to-month,DSL,Yes,Yes,Credit Card,1,1000,44000,No
+CUST-11002,Male,0,21,Two year,Fiber optic,No,Yes,UPI,2,1251,26271,No
+CUST-11003,Male,0,28,Two year,No,No,No,UPI,0,429,12012,No
+CUST-11004,Male,0,54,One year,No,No,No,Credit Card,3,245,13230,No
+CUST-11005,Male,0,54,Month-to-month,DSL,Yes,No,UPI,1,479,25866,No
+CUST-11006,Female,0,65,Month-to-month,Fiber optic,No,No,Net Banking,1,1558,101270,No
+CUST-11007,Male,0,21,Month-to-month,DSL,No,No,Credit Card,0,853,17913,Yes
+CUST-11008,Female,0,13,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1367,17771,Yes
+CUST-11009,Female,0,57,Month-to-month,Fiber optic,No,No,Net Banking,1,904,51528,No
+CUST-11010,Male,1,49,One year,Fiber optic,Yes,No,UPI,3,1679,82271,Yes
+CUST-11011,Male,0,54,One year,No,Yes,No,UPI,2,558,30132,No
+CUST-11012,Female,0,10,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),1,1585,15850,No
+CUST-11013,Male,0,53,Month-to-month,DSL,No,No,UPI,2,945,50085,No
+CUST-11014,Male,0,44,Month-to-month,DSL,Yes,Yes,Net Banking,0,951,41844,No
+CUST-11015,Female,0,47,Month-to-month,DSL,No,No,UPI,0,530,24910,Yes
+CUST-11016,Female,1,53,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),1,1541,81673,No
+CUST-11017,Male,0,46,Month-to-month,No,Yes,No,Auto-Debit (Bank),3,460,21160,Yes
+CUST-11018,Female,0,13,Month-to-month,DSL,No,No,Credit Card,2,750,9750,Yes
+CUST-11019,Male,0,37,Month-to-month,DSL,Yes,No,UPI,4,896,33152,No
+CUST-11020,Male,0,24,Two year,Fiber optic,No,Yes,UPI,1,1543,37032,No
+CUST-11021,Male,0,2,One year,DSL,No,No,Credit Card,2,670,1340,Yes
+CUST-11022,Female,0,14,Month-to-month,Fiber optic,Yes,No,UPI,0,1110,15540,No
+CUST-11023,Female,1,10,Month-to-month,Fiber optic,Yes,Yes,Credit Card,0,1247,12470,Yes
+CUST-11024,Female,0,35,One year,Fiber optic,No,Yes,Auto-Debit (Bank),0,979,34265,Yes
+CUST-11025,Female,0,25,Two year,No,Yes,No,Credit Card,0,390,9750,No
+CUST-11026,Female,0,3,Month-to-month,Fiber optic,No,No,Credit Card,0,1475,4425,Yes
+CUST-11027,Male,0,17,Two year,Fiber optic,No,No,UPI,1,1243,21131,Yes
+CUST-11028,Male,0,12,Two year,DSL,No,No,Auto-Debit (Bank),2,744,8928,No
+CUST-11029,Male,0,54,Two year,DSL,Yes,No,Net Banking,3,734,39636,No
+CUST-11030,Male,0,24,One year,Fiber optic,Yes,No,Auto-Debit (Bank),5,1120,26880,No
+CUST-11031,Female,0,29,One year,DSL,Yes,No,Net Banking,2,778,22562,No
+CUST-11032,Male,0,43,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),1,1283,55169,No
+CUST-11033,Female,0,25,One year,Fiber optic,No,Yes,UPI,2,1543,38575,Yes
+CUST-11034,Male,1,60,One year,Fiber optic,No,No,Auto-Debit (Bank),2,805,48300,No
+CUST-11035,Female,0,65,One year,No,Yes,Yes,Net Banking,0,552,35880,No
+CUST-11036,Female,0,28,Month-to-month,Fiber optic,Yes,No,UPI,1,918,25704,Yes
+CUST-11037,Male,0,16,One year,Fiber optic,No,No,Net Banking,1,1134,18144,No
+CUST-11038,Male,1,47,Two year,Fiber optic,No,Yes,Net Banking,2,1651,77597,No
+CUST-11039,Male,1,58,Month-to-month,No,No,Yes,UPI,1,565,32770,Yes
+CUST-11040,Male,0,27,Two year,Fiber optic,No,No,UPI,0,1071,28917,No
+CUST-11041,Female,1,53,One year,Fiber optic,No,Yes,Credit Card,0,1566,82998,No
+CUST-11042,Male,0,42,Two year,Fiber optic,No,No,UPI,3,1466,61572,Yes
+CUST-11043,Male,0,59,Month-to-month,Fiber optic,No,No,Credit Card,1,1177,69443,Yes
+CUST-11044,Female,0,47,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,641,30127,Yes
+CUST-11045,Male,0,34,Two year,DSL,No,Yes,Auto-Debit (Bank),3,811,27574,No
+CUST-11046,Male,0,37,Month-to-month,Fiber optic,Yes,Yes,Credit Card,3,1821,67377,Yes
+CUST-11047,Male,0,6,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),2,1865,11190,Yes
+CUST-11048,Male,0,7,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),0,1329,9303,Yes
+CUST-11049,Male,0,25,Month-to-month,Fiber optic,No,No,UPI,4,678,16950,Yes
+CUST-11050,Female,0,33,Month-to-month,Fiber optic,No,Yes,UPI,0,1208,39864,No
+CUST-11051,Male,0,55,One year,DSL,Yes,No,Auto-Debit (Bank),2,642,35310,No
+CUST-11052,Male,0,58,Month-to-month,No,No,No,Credit Card,1,306,17748,No
+CUST-11053,Male,0,7,Month-to-month,No,No,No,UPI,4,213,1491,Yes
+CUST-11054,Male,0,57,Month-to-month,No,Yes,No,Auto-Debit (Bank),4,450,25650,No
+CUST-11055,Male,1,12,Month-to-month,DSL,No,Yes,Credit Card,4,1235,14820,Yes
+CUST-11056,Female,0,16,Two year,DSL,No,Yes,UPI,2,929,14864,No
+CUST-11057,Male,0,43,Two year,Fiber optic,No,No,UPI,2,976,41968,No
+CUST-11058,Female,0,7,Month-to-month,DSL,No,No,Net Banking,3,596,4172,Yes
+CUST-11059,Female,0,51,One year,Fiber optic,No,Yes,Credit Card,0,1209,61659,No
+CUST-11060,Male,0,32,Month-to-month,DSL,No,Yes,Auto-Debit (Bank),0,886,28352,Yes
+CUST-11061,Male,0,8,One year,DSL,No,No,Credit Card,3,502,4016,No
+CUST-11062,Male,1,72,Two year,Fiber optic,No,Yes,UPI,3,990,71280,No
+CUST-11063,Male,0,45,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),4,847,38115,No
+CUST-11064,Female,1,59,Month-to-month,No,No,No,Auto-Debit (Bank),1,460,27140,No
+CUST-11065,Male,1,4,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),0,948,3792,No
+CUST-11066,Male,0,67,Month-to-month,DSL,No,No,UPI,1,815,54605,Yes
+CUST-11067,Male,1,29,Two year,No,No,No,UPI,1,295,8555,No
+CUST-11068,Male,0,29,Month-to-month,DSL,No,No,UPI,2,785,22765,Yes
+CUST-11069,Male,0,28,One year,DSL,No,No,Net Banking,0,624,17472,No
+CUST-11070,Male,0,44,One year,Fiber optic,Yes,No,Auto-Debit (Bank),0,1280,56320,No
+CUST-11071,Female,1,4,One year,Fiber optic,No,No,Auto-Debit (Bank),2,704,2816,Yes
+CUST-11072,Female,1,9,Month-to-month,No,Yes,Yes,UPI,0,522,4698,No
+CUST-11073,Male,0,5,Two year,DSL,Yes,Yes,UPI,2,885,4425,No
+CUST-11074,Male,0,56,Month-to-month,DSL,No,Yes,Credit Card,0,773,43288,No
+CUST-11075,Male,0,50,One year,Fiber optic,Yes,Yes,Auto-Debit (Bank),4,1300,65000,Yes
+CUST-11076,Female,0,15,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),2,1090,16350,No
+CUST-11077,Male,0,32,Month-to-month,No,No,No,UPI,0,269,8608,Yes
+CUST-11078,Female,0,28,One year,Fiber optic,No,No,Credit Card,2,626,17528,Yes
+CUST-11079,Male,0,22,Month-to-month,DSL,No,No,UPI,6,574,12628,Yes
+CUST-11080,Male,0,17,Month-to-month,Fiber optic,Yes,No,UPI,2,935,15895,Yes
+CUST-11081,Male,1,59,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),3,1155,68145,Yes
+CUST-11082,Male,0,71,Month-to-month,No,No,No,UPI,0,325,23075,Yes
+CUST-11083,Female,0,57,One year,DSL,No,Yes,UPI,1,984,56088,No
+CUST-11084,Female,0,26,Two year,Fiber optic,No,Yes,Credit Card,2,1102,28652,No
+CUST-11085,Male,1,25,Month-to-month,DSL,No,No,Credit Card,0,738,18450,Yes
+CUST-11086,Male,1,10,Month-to-month,DSL,Yes,No,Credit Card,1,947,9470,No
+CUST-11087,Female,0,45,Month-to-month,Fiber optic,No,Yes,Auto-Debit (Bank),2,1098,49410,No
+CUST-11088,Female,0,11,Month-to-month,No,No,Yes,UPI,1,485,5335,Yes
+CUST-11089,Female,0,53,One year,DSL,Yes,No,UPI,0,1077,57081,No
+CUST-11090,Female,0,72,One year,No,Yes,Yes,Net Banking,3,579,41688,No
+CUST-11091,Male,0,68,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),1,947,64396,No
+CUST-11092,Female,0,28,Month-to-month,Fiber optic,Yes,No,Credit Card,3,1121,31388,Yes
+CUST-11093,Male,0,65,Month-to-month,Fiber optic,No,No,UPI,0,1101,71565,No
+CUST-11094,Female,0,49,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),5,1748,85652,No
+CUST-11095,Female,0,47,Two year,No,Yes,No,UPI,4,454,21338,No
+CUST-11096,Female,0,52,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),3,915,47580,Yes
+CUST-11097,Female,0,54,Month-to-month,DSL,No,No,Net Banking,2,481,25974,No
+CUST-11098,Female,1,60,Two year,Fiber optic,No,No,Net Banking,1,725,43500,No
+CUST-11099,Male,0,57,Two year,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1437,81909,No
+CUST-11100,Male,1,47,Month-to-month,DSL,No,No,Auto-Debit (Bank),3,890,41830,No
+CUST-11101,Female,0,31,Month-to-month,Fiber optic,Yes,No,Net Banking,1,1603,49693,No
+CUST-11102,Female,0,46,Month-to-month,Fiber optic,No,No,Credit Card,0,637,29302,Yes
+CUST-11103,Male,0,26,One year,DSL,Yes,No,UPI,1,379,9854,No
+CUST-11104,Female,0,5,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),2,1054,5270,No
+CUST-11105,Female,0,52,Month-to-month,Fiber optic,No,Yes,UPI,1,1347,70044,No
+CUST-11106,Male,0,54,One year,Fiber optic,No,No,Auto-Debit (Bank),1,1163,62802,Yes
+CUST-11107,Female,0,33,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),0,1298,42834,No
+CUST-11108,Female,0,50,Two year,No,No,No,Auto-Debit (Bank),1,206,10300,No
+CUST-11109,Male,0,38,Month-to-month,Fiber optic,No,No,UPI,1,973,36974,No
+CUST-11110,Male,0,27,Month-to-month,Fiber optic,Yes,Yes,UPI,3,1711,46197,Yes
+CUST-11111,Male,0,15,One year,Fiber optic,No,No,Auto-Debit (Bank),1,1307,19605,Yes
+CUST-11112,Female,0,61,Month-to-month,DSL,Yes,Yes,Credit Card,2,797,48617,Yes
+CUST-11113,Male,0,21,Two year,Fiber optic,Yes,No,Credit Card,3,1728,36288,No
+CUST-11114,Male,0,46,One year,DSL,Yes,No,UPI,5,704,32384,No
+CUST-11115,Male,1,69,Month-to-month,Fiber optic,No,Yes,Net Banking,1,1581,109089,Yes
+CUST-11116,Male,0,6,One year,Fiber optic,No,No,Net Banking,1,444,2664,Yes
+CUST-11117,Male,0,38,Month-to-month,Fiber optic,No,Yes,UPI,0,1743,66234,No
+CUST-11118,Male,1,62,Two year,DSL,Yes,Yes,UPI,4,1035,64170,No
+CUST-11119,Female,0,62,Month-to-month,No,No,No,Credit Card,0,481,29822,No
+CUST-11120,Female,0,46,One year,Fiber optic,Yes,No,Credit Card,3,1637,75302,No
+CUST-11121,Male,0,13,Month-to-month,DSL,No,No,Net Banking,2,481,6253,Yes
+CUST-11122,Male,0,3,Month-to-month,No,No,No,Net Banking,3,264,792,Yes
+CUST-11123,Male,0,6,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),2,1665,9990,Yes
+CUST-11124,Female,0,8,Two year,No,No,No,Auto-Debit (Bank),3,338,2704,No
+CUST-11125,Female,0,44,Month-to-month,Fiber optic,Yes,Yes,UPI,1,1531,67364,No
+CUST-11126,Female,0,33,Month-to-month,No,No,Yes,UPI,3,436,14388,Yes
+CUST-11127,Female,1,50,Two year,DSL,No,No,Auto-Debit (Bank),1,487,24350,No
+CUST-11128,Female,0,11,Two year,No,No,No,Auto-Debit (Bank),4,264,2904,No
+CUST-11129,Female,0,28,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,1035,28980,No
+CUST-11130,Female,0,70,Month-to-month,Fiber optic,No,No,Credit Card,4,887,62090,Yes
+CUST-11131,Female,0,41,Month-to-month,No,Yes,No,UPI,2,361,14801,No
+CUST-11132,Female,0,16,Two year,Fiber optic,No,Yes,Auto-Debit (Bank),3,1163,18608,Yes
+CUST-11133,Male,0,68,Month-to-month,Fiber optic,No,Yes,UPI,1,1550,105400,No
+CUST-11134,Male,0,48,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),3,924,44352,No
+CUST-11135,Male,1,56,One year,DSL,Yes,No,Credit Card,1,936,52416,No
+CUST-11136,Male,0,64,Month-to-month,No,No,No,Credit Card,3,249,15936,Yes
+CUST-11137,Female,0,59,Month-to-month,Fiber optic,No,Yes,Net Banking,1,1328,78352,No
+CUST-11138,Female,0,62,Month-to-month,DSL,No,No,UPI,2,1081,67022,Yes
+CUST-11139,Male,0,11,Month-to-month,DSL,Yes,Yes,Auto-Debit (Bank),2,1234,13574,Yes
+CUST-11140,Female,0,18,Month-to-month,Fiber optic,No,Yes,UPI,1,1283,23094,Yes
+CUST-11141,Male,0,19,One year,Fiber optic,Yes,No,Auto-Debit (Bank),2,1204,22876,No
+CUST-11142,Female,0,55,Month-to-month,Fiber optic,No,Yes,Credit Card,1,1362,74910,No
+CUST-11143,Male,0,26,One year,Fiber optic,No,No,Credit Card,3,1309,34034,Yes
+CUST-11144,Female,0,6,Two year,No,Yes,Yes,Net Banking,4,517,3102,No
+CUST-11145,Female,0,4,One year,DSL,No,No,UPI,1,522,2088,Yes
+CUST-11146,Male,0,29,Month-to-month,DSL,No,No,Net Banking,1,688,19952,No
+CUST-11147,Female,0,59,Month-to-month,No,No,Yes,UPI,2,485,28615,No
+CUST-11148,Male,0,17,Month-to-month,Fiber optic,No,No,Net Banking,1,1210,20570,Yes
+CUST-11149,Male,0,43,Month-to-month,DSL,No,Yes,UPI,4,706,30358,Yes
+CUST-11150,Male,0,66,Month-to-month,Fiber optic,No,No,UPI,3,1057,69762,No
+CUST-11151,Male,0,34,One year,No,Yes,Yes,Auto-Debit (Bank),3,665,22610,No
+CUST-11152,Female,0,8,Month-to-month,Fiber optic,Yes,Yes,Net Banking,2,1550,12400,Yes
+CUST-11153,Female,0,13,Month-to-month,No,Yes,Yes,UPI,1,583,7579,Yes
+CUST-11154,Female,1,8,Month-to-month,Fiber optic,No,Yes,UPI,0,1581,12648,Yes
+CUST-11155,Male,0,65,One year,Fiber optic,No,No,Credit Card,2,1034,67210,No
+CUST-11156,Female,1,43,Month-to-month,DSL,No,No,Auto-Debit (Bank),0,791,34013,Yes
+CUST-11157,Male,0,39,One year,Fiber optic,No,Yes,UPI,4,1345,52455,Yes
+CUST-11158,Female,0,59,Month-to-month,DSL,No,No,Auto-Debit (Bank),2,644,37996,No
+CUST-11159,Female,0,44,Two year,Fiber optic,No,Yes,Auto-Debit (Bank),0,1475,64900,No
+CUST-11160,Female,0,9,Two year,DSL,No,No,Net Banking,0,607,5463,No
+CUST-11161,Male,1,37,Month-to-month,Fiber optic,No,No,Credit Card,1,1256,46472,Yes
+CUST-11162,Female,0,36,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),1,1174,42264,No
+CUST-11163,Female,0,28,Month-to-month,Fiber optic,Yes,No,Net Banking,2,1382,38696,Yes
+CUST-11164,Male,0,42,Month-to-month,Fiber optic,No,No,Auto-Debit (Bank),0,1084,45528,Yes
+CUST-11165,Female,0,43,One year,Fiber optic,Yes,Yes,UPI,0,1392,59856,No
+CUST-11166,Male,0,42,Two year,Fiber optic,Yes,No,UPI,1,1352,56784,No
+CUST-11167,Female,0,66,One year,Fiber optic,No,No,Auto-Debit (Bank),2,1250,82500,No
+CUST-11168,Male,0,55,Two year,Fiber optic,Yes,No,UPI,1,1327,72985,No
+CUST-11169,Male,0,72,Month-to-month,DSL,No,No,Net Banking,4,731,52632,No
+CUST-11170,Female,0,48,Month-to-month,No,No,No,Credit Card,2,362,17376,Yes
+CUST-11171,Male,0,22,One year,Fiber optic,No,No,UPI,3,1183,26026,No
+CUST-11172,Male,1,27,Month-to-month,DSL,Yes,No,Auto-Debit (Bank),2,910,24570,Yes
+CUST-11173,Male,1,67,One year,DSL,No,No,Credit Card,2,873,58491,Yes
+CUST-11174,Male,0,13,Month-to-month,Fiber optic,No,No,Net Banking,1,920,11960,Yes
+CUST-11175,Male,0,45,Month-to-month,DSL,No,Yes,Net Banking,3,922,41490,Yes
+CUST-11176,Male,0,10,Two year,Fiber optic,No,No,Auto-Debit (Bank),2,1106,11060,No
+CUST-11177,Female,0,9,Month-to-month,DSL,No,No,Credit Card,3,1066,9594,Yes
+CUST-11178,Male,0,54,Two year,Fiber optic,Yes,Yes,Auto-Debit (Bank),1,1339,72306,No
+CUST-11179,Male,1,27,Two year,DSL,No,Yes,Auto-Debit (Bank),2,990,26730,No
+CUST-11180,Female,0,34,Two year,DSL,No,No,UPI,1,764,25976,No
+CUST-11181,Female,1,1,One year,Fiber optic,No,Yes,UPI,1,1419,1419,Yes
+CUST-11182,Female,0,32,One year,Fiber optic,Yes,Yes,Auto-Debit (Bank),0,1337,42784,Yes
+CUST-11183,Female,0,71,Two year,No,No,No,UPI,3,391,27761,No
+CUST-11184,Female,0,67,Month-to-month,Fiber optic,No,Yes,UPI,5,1759,117853,Yes
+CUST-11185,Female,1,20,Month-to-month,DSL,Yes,No,Credit Card,2,721,14420,No
+CUST-11186,Female,0,35,One year,No,No,Yes,UPI,1,318,11130,No
+CUST-11187,Male,0,17,Month-to-month,DSL,Yes,Yes,Auto-Debit (Bank),0,627,10659,Yes
+CUST-11188,Male,0,18,Month-to-month,DSL,No,No,Auto-Debit (Bank),1,959,17262,Yes
+CUST-11189,Female,0,45,Month-to-month,DSL,No,No,Net Banking,2,538,24210,Yes
+CUST-11190,Male,0,53,One year,No,No,Yes,Auto-Debit (Bank),0,344,18232,No
+CUST-11191,Male,0,68,Two year,Fiber optic,No,Yes,UPI,1,1067,72556,No
+CUST-11192,Male,0,65,Month-to-month,Fiber optic,Yes,No,Auto-Debit (Bank),2,1121,72865,No
+CUST-11193,Female,0,1,Two year,Fiber optic,No,Yes,Credit Card,1,1496,1496,Yes
+CUST-11194,Female,0,58,One year,No,No,Yes,Net Banking,5,448,25984,No
+CUST-11195,Male,0,26,Two year,DSL,Yes,Yes,Auto-Debit (Bank),0,1015,26390,No
+CUST-11196,Female,0,20,One year,Fiber optic,No,No,UPI,2,1517,30340,No
+CUST-11197,Male,0,10,Two year,No,No,No,Net Banking,0,289,2890,No
+CUST-11198,Male,0,59,Month-to-month,DSL,Yes,No,UPI,0,981,57879,No
+CUST-11199,Male,0,41,Two year,Fiber optic,Yes,No,Auto-Debit (Bank),0,1170,47970,No
